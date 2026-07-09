@@ -1,0 +1,6 @@
+Could not parse cdna field NM_000059.3:c.(?_-227)_67+?del. Error was NM_000059.3:c.(?_-227)_67+?del: char 15: expected one of '*', or a digit
+Could not process line. Skipping variant: NM_000059.3:c.(?_-227)_67+?del
+Could not parse cdna field NM_000059.3:c.7008-?_7805+?del. Error was NM_000059.3:c.7008-?_7805+?del: char 19: expected a digit
+Could not process line. Skipping variant: NM_000059.3:c.7008-?_7805+?del
+Could not parse cdna field NM_000059.3:c.9257-?_(*1_?)del. Error was NM_000059.3:c.9257-?_(*1_?)del: char 19: expected a digit
+Could not process line. Skipping variant: NM_000059.3:c.9257-?_(*1_?)del

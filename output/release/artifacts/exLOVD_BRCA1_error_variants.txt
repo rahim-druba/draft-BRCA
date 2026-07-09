@@ -1,0 +1,3 @@
+Could not process line. Skipping variant: NM_007294.3:c.-676T>A
+Could not parse cdna field NM_007294.3:c.135-?_441+?dup. Error was NM_007294.3:c.135-?_441+?dup: char 18: expected a digit
+Could not process line. Skipping variant: NM_007294.3:c.135-?_441+?dup

@@ -1,0 +1,161 @@
+ 2025-11-18 07:21:55,138 get_ca_id.py    Requesting chunk of size 50000 from http://reg.clinicalgenome.org/alleles?file=hgvs
+ 2025-11-18 07:26:28,379 get_ca_id.py    Requesting chunk of size 26756 from http://reg.clinicalgenome.org/alleles?file=hgvs
+ 2025-11-18 07:54:43,921 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32315186del out of _:CA
+ 2025-11-18 07:54:44,419 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32315427del out of _:CA
+ 2025-11-18 07:54:44,453 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32315439C>G out of _:CA
+ 2025-11-18 07:54:44,487 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32315471_32315481del out of _:CA
+ 2025-11-18 07:54:47,137 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32316423C>G out of _:CA
+ 2025-11-18 07:54:47,435 get_ca_id.py    Server could not process NC_000013.11:g.32316450C>W: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'W' was found
+ 2025-11-18 07:54:51,806 get_ca_id.py    Server could not process NC_000013.11:g.32319209_32335388dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:54:52,858 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32319331T>A out of _:CA
+ 2025-11-18 07:54:53,094 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32319396T>G out of _:CA
+ 2025-11-18 07:54:53,329 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32319655G>A out of _:CA
+ 2025-11-18 07:54:59,699 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32325206_32325242delinsTT out of _:CA
+ 2025-11-18 07:54:59,744 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32325283dup out of _:CA
+ 2025-11-18 07:54:59,766 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32325297_32325298insC out of _:CA
+ 2025-11-18 07:55:02,071 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32326322dup out of _:CA
+ 2025-11-18 07:55:02,844 get_ca_id.py    Server could not process NC_000013.11:g.32326578_32340895del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:03,143 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32326630T>C out of _:CA
+ 2025-11-18 07:55:07,153 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32329499A>T out of _:CA
+ 2025-11-18 07:55:07,196 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32329512dup out of _:CA
+ 2025-11-18 07:55:07,206 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32329539T>A out of _:CA
+ 2025-11-18 07:55:09,921 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32331032del out of _:CA
+ 2025-11-18 07:55:14,514 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32332761del out of _:CA
+ 2025-11-18 07:55:20,184 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32333429T>C out of _:CA
+ 2025-11-18 07:55:25,663 get_ca_id.py    Server could not process NC_000013.11:g.32336694C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:55:33,244 get_ca_id.py    Server could not process NC_000013.11:g.32339320C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:55:35,209 get_ca_id.py    Server could not process NC_000013.11:g.32340037C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:55:36,710 get_ca_id.py    Server could not process NC_000013.11:g.32340774_32355273del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:36,711 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32340775dup out of _:CA
+ 2025-11-18 07:55:37,905 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32341323_32341324insCTGTCAGCCAT out of _:CA
+ 2025-11-18 07:55:37,906 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32341323_32341324insCTGTCTCTTATACACATCTCGCCAT out of _:CA
+ 2025-11-18 07:55:39,503 get_ca_id.py    Server could not process NC_000013.11:g.32343971_32349243dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:40,502 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32344690T>G out of _:CA
+ 2025-11-18 07:55:40,505 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32344693A>G out of _:CA
+ 2025-11-18 07:55:40,553 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32344727_32344728insG out of _:CA
+ 2025-11-18 07:55:40,579 get_ca_id.py    Server could not process NC_000013.11:g.32344743_32352093dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:41,674 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32346926T>G out of _:CA
+ 2025-11-18 07:55:41,745 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32347000A>C out of _:CA
+ 2025-11-18 07:55:43,442 get_ca_id.py    Server could not process NC_000013.11:g.32350732_32355858dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:45,537 get_ca_id.py    Server could not process NC_000013.11:g.32355041G>Y: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'Y' was found
+ 2025-11-18 07:55:46,245 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32355318T>G out of _:CA
+ 2025-11-18 07:55:47,438 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32356652_32356653insCA out of _:CA
+ 2025-11-18 07:55:47,439 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32356694del out of _:CA
+ 2025-11-18 07:55:48,927 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32358514A>G out of _:CA
+ 2025-11-18 07:55:50,525 get_ca_id.py    Server could not process NC_000013.11:g.32362691C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:55:50,534 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32362738G>A out of _:CA
+ 2025-11-18 07:55:51,217 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32363567_32363568insTGTCT out of _:CA
+ 2025-11-18 07:55:51,239 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32363624A>T out of _:CA
+ 2025-11-18 07:55:52,061 get_ca_id.py    Server could not process NC_000013.11:g.32366619_32376318dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:53,020 get_ca_id.py    Server could not process NC_000013.11:g.32370548C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:55:53,284 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32371101_32371103delinsTT out of _:CA
+ 2025-11-18 07:55:53,979 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32376806G>C out of _:CA
+ 2025-11-18 07:55:54,489 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32379516dup out of _:CA
+ 2025-11-18 07:55:54,522 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32379580A>G out of _:CA
+ 2025-11-18 07:55:54,677 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32379959_32380023del out of _:CA
+ 2025-11-18 07:55:54,743 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32380184T>G out of _:CA
+ 2025-11-18 07:55:54,743 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32380185T>C out of _:CA
+ 2025-11-18 07:55:56,653 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32394980T>G out of _:CA
+ 2025-11-18 07:55:56,693 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32395064A>G out of _:CA
+ 2025-11-18 07:55:56,938 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32397070A>G out of _:CA
+ 2025-11-18 07:55:57,066 get_ca_id.py    Could not extract ca_id for NC_000013.11:g.32398231_32398232del out of _:CA
+ 2025-11-18 07:55:57,273 get_ca_id.py    Server could not process NC_000013.11:g.32398437C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:55:57,614 get_ca_id.py    Server could not process NC_000017.11:g.43037405_43048457del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:58,485 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43045964_43048457del out of _:CA
+ 2025-11-18 07:55:58,720 get_ca_id.py    Server could not process NC_000017.11:g.43047299_43054952dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:58,726 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43047440C>A out of _:CA
+ 2025-11-18 07:55:59,128 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43048392_43054938del out of _:CA
+ 2025-11-18 07:55:59,166 get_ca_id.py    Server could not process NC_000017.11:g.43048585_43059975del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:59,166 get_ca_id.py    Server could not process NC_000017.11:g.43048589_43059975del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:59,201 get_ca_id.py    Server could not process NC_000017.11:g.43048775_43065086del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:55:59,218 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43049043A>G out of _:CA
+ 2025-11-18 07:55:59,219 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43049091dup out of _:CA
+ 2025-11-18 07:55:59,846 get_ca_id.py    Server could not process NC_000017.11:g.43052239_43075639del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:00,386 get_ca_id.py    Server could not process NC_000017.11:g.43054963_43065044dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:00,574 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43056991_43056992insAAAGTATTCAAC out of _:CA
+ 2025-11-18 07:56:00,586 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43056991_43056992insGTTGAATACTTT out of _:CA
+ 2025-11-18 07:56:00,636 get_ca_id.py    Server could not process NC_000017.11:g.43057052_43067695del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:01,068 get_ca_id.py    Server could not process NC_000017.11:g.43057619_43068060del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:01,376 get_ca_id.py    Server could not process NC_000017.11:g.43059207_43065412dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:01,377 get_ca_id.py    Server could not process NC_000017.11:g.43059208_43065412dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:01,686 get_ca_id.py    Server could not process NC_000017.11:g.43060764_43066736dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:01,953 get_ca_id.py    Server could not process NC_000017.11:g.43063155_43099535del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:01,972 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43063247del out of _:CA
+ 2025-11-18 07:56:02,288 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43063396_43063400del out of _:CA
+ 2025-11-18 07:56:02,401 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43063864_43063869del out of _:CA
+ 2025-11-18 07:56:02,799 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43064935_43070037del out of _:CA
+ 2025-11-18 07:56:02,990 get_ca_id.py    Server could not process NC_000017.11:g.43066664_43083410dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:03,660 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43067524_43070202del out of _:CA
+ 2025-11-18 07:56:03,703 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43067542C>T out of _:CA
+ 2025-11-18 07:56:05,102 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43070020_43072650del out of _:CA
+ 2025-11-18 07:56:05,122 get_ca_id.py    Server could not process NC_000017.11:g.43070192_43078343dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,122 get_ca_id.py    Server could not process NC_000017.11:g.43070192_43078360dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,125 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43070308_43070958del out of _:CA
+ 2025-11-18 07:56:05,126 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43070704T>C out of _:CA
+ 2025-11-18 07:56:05,131 get_ca_id.py    Server could not process NC_000017.11:g.43070928_43082575del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,143 get_ca_id.py    Server could not process NC_000017.11:g.43071030C>D: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'D' was found
+ 2025-11-18 07:56:05,153 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43071185del out of _:CA
+ 2025-11-18 07:56:05,184 get_ca_id.py    Server could not process NC_000017.11:g.43074278_43099952dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,185 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43074304del out of _:CA
+ 2025-11-18 07:56:05,185 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43074314_43074332del out of _:CA
+ 2025-11-18 07:56:05,204 get_ca_id.py    Server could not process NC_000017.11:g.43075434_43107018del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,213 get_ca_id.py    Server could not process NC_000017.11:g.43075649_43084251dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,214 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43076443T>A out of _:CA
+ 2025-11-18 07:56:05,214 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43076443T>G out of _:CA
+ 2025-11-18 07:56:05,214 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43076486dup out of _:CA
+ 2025-11-18 07:56:05,214 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43076510_43076516delinsATTTTTACG out of _:CA
+ 2025-11-18 07:56:05,237 get_ca_id.py    Server could not process NC_000017.11:g.43077899_43101663del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,246 get_ca_id.py    Server could not process NC_000017.11:g.43077984_43102319del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,256 get_ca_id.py    Server could not process NC_000017.11:g.43078002_43101768del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,265 get_ca_id.py    Server could not process NC_000017.11:g.43078279_43084358dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,266 get_ca_id.py    Server could not process NC_000017.11:g.43078281_43084362dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,268 get_ca_id.py    Server could not process NC_000017.11:g.43078282_43084362dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,284 get_ca_id.py    Server could not process NC_000017.11:g.43081201_43091610del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:05,285 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43082397_43082398insG out of _:CA
+ 2025-11-18 07:56:05,327 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43087326_43093887del out of _:CA
+ 2025-11-18 07:56:05,345 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43090941_43090942delinsC out of _:CA
+ 2025-11-18 07:56:05,910 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43091609_43091613del out of _:CA
+ 2025-11-18 07:56:06,036 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43091674del out of _:CA
+ 2025-11-18 07:56:06,401 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43091861_43091862insT out of _:CA
+ 2025-11-18 07:56:07,829 get_ca_id.py    Server could not process NC_000017.11:g.43092511G>Y: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'Y' was found
+ 2025-11-18 07:56:10,048 get_ca_id.py    Server could not process NC_000017.11:g.43093119C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:56:10,630 get_ca_id.py    Server could not process NC_000017.11:g.43093276A>Y: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'Y' was found
+ 2025-11-18 07:56:12,405 get_ca_id.py    Server could not process NC_000017.11:g.43093738A>Y: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'Y' was found
+ 2025-11-18 07:56:14,268 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43094360dup out of _:CA
+ 2025-11-18 07:56:21,787 get_ca_id.py    Server could not process NC_000017.11:g.43095487_43111037delinsCTCTGCCTCCTGGGTTCACGCCATTCTCCTGC: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:21,846 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43095531_43095532insT out of _:CA
+ 2025-11-18 07:56:22,865 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43095838G>T out of _:CA
+ 2025-11-18 07:56:28,664 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43097224dup out of _:CA
+ 2025-11-18 07:56:28,669 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43097224A>G out of _:CA
+ 2025-11-18 07:56:34,873 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43099383_43102601del out of _:CA
+ 2025-11-18 07:56:35,051 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43099480_43101710del out of _:CA
+ 2025-11-18 07:56:35,202 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43099523_43100982del out of _:CA
+ 2025-11-18 07:56:35,224 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43099555_43099562dup out of _:CA
+ 2025-11-18 07:56:35,989 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43099774_43101008del out of _:CA
+ 2025-11-18 07:56:36,725 get_ca_id.py    Server could not process NC_000017.11:g.43099824C>R: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'R' was found
+ 2025-11-18 07:56:38,024 get_ca_id.py    Server could not process NC_000017.11:g.43100073_43110329del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:47,168 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43102514_43107537del out of _:CA
+ 2025-11-18 07:56:47,171 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43104070_43104071delinsAG out of _:CA
+ 2025-11-18 07:56:47,171 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43104082dup out of _:CA
+ 2025-11-18 07:56:47,171 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43104107A>G out of _:CA
+ 2025-11-18 07:56:47,173 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43104841_43104842delinsTG out of _:CA
+ 2025-11-18 07:56:47,173 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43104867_43104868insGTAA out of _:CA
+ 2025-11-18 07:56:47,198 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43106455dup out of _:CA
+ 2025-11-18 07:56:47,198 get_ca_id.py    Server could not process NC_000017.11:g.43106480A>Y: HgvsParsingError. Given HGVS expressions cannot be parsed. It is incorrect or not supported.. Single nucleotide was expected (A,C,G or T) but the character 'Y' was found
+ 2025-11-18 07:56:47,640 get_ca_id.py    Server could not process NC_000017.11:g.43111476_43121637del: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:47,653 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43114179_43118532del out of _:CA
+ 2025-11-18 07:56:47,654 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43114746_43119802del out of _:CA
+ 2025-11-18 07:56:47,654 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43115102_43124214del out of _:CA
+ 2025-11-18 07:56:47,671 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43122408_43124941del out of _:CA
+ 2025-11-18 07:56:47,673 get_ca_id.py    Server could not process NC_000017.11:g.43123459_43130814dup: VariationTooLong. Variation given on the input is too long. There is 10000 bp limit for variation's length.. VariationTooLong
+ 2025-11-18 07:56:47,673 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43123983A>T out of _:CA
+ 2025-11-18 07:56:47,673 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43123988C>T out of _:CA
+ 2025-11-18 07:56:47,687 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43124003T>G out of _:CA
+ 2025-11-18 07:56:47,688 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43124010_43124017delinsTAG out of _:CA
+ 2025-11-18 07:56:47,688 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43124012_43124013insG out of _:CA
+ 2025-11-18 07:56:47,688 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43124013delinsGTG out of _:CA
+ 2025-11-18 07:56:47,688 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43124013_43124014insG out of _:CA
+ 2025-11-18 07:56:47,696 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43124756T>A out of _:CA
+ 2025-11-18 07:56:47,697 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43125141_43125146delinsG out of _:CA
+ 2025-11-18 07:56:47,697 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43125564G>C out of _:CA
+ 2025-11-18 07:56:47,698 get_ca_id.py    Could not extract ca_id for NC_000017.11:g.43126197C>T out of _:CA

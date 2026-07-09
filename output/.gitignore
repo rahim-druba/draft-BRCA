@@ -1,3 +1,30 @@
-*
-!.gitignore
-!README.md
+# Large genome reference files
+hg38.fa
+hg38.fa.gz
+hg38.fa.fai
+
+# Large VCF datasets (>50MB)
+ClinVar.vcf
+gnomADv2.sorted.hg38.vcf
+gnomADv3.sorted.hg38.vcf
+gnomADv4.sorted.hg38.vcf
+
+# Large merged variant TSV
+variants_output.tsv
+
+# Large DL training npy
+X_cnn_train.npy
+
+# Large release artifacts (>50MB)
+release/reports_with_change_types.tsv
+release/built_with_change_types.tsv
+release/artifacts/reports.tsv
+release/artifacts/merged.tsv
+release/artifacts/brca-pseudonym-generator.log
+
+# Large release diff files (>50MB)
+release/diff/diff_reports.json
+release/diff/diff_reports.txt
+release/diff/diff.json
+release/diff/diff.txt
+release/diff/removed_reports.tsv

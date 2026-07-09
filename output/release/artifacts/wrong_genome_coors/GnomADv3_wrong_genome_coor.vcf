@@ -1,0 +1,56 @@
+##fileformat=VCFv4.0
+##source=gnomAD
+##reference=GRCh37
+##INFO=<ID=genome_ac,Number=.,Type=String,Description="Total count of observed alternate alleles (variant) in genomes">
+##INFO=<ID=genome_an,Number=.,Type=String,Description="Total number of total chromosomes studied (for this variant) in genomes">
+##INFO=<ID=genome_af,Number=.,Type=String,Description="Overall allele frequency (for genomes) according to all studied populations, per gnomAD">
+##INFO=<ID=alt,Number=.,Type=String,Description="Alternate base(s)">
+##INFO=<ID=chrom,Number=.,Type=String,Description="Chromosome">
+##INFO=<ID=hgvs,Number=.,Type=String,Description="HGVS variant alias which references the nucleotide change based on the location in the coding DNA, not the genomic DNA">
+##INFO=<ID=pos,Number=.,Type=String,Description="Position according to hg19">
+##INFO=<ID=ref,Number=.,Type=String,Description="Reference base(s)">
+##INFO=<ID=variant_id,Number=.,Type=String,Description="Identifier provided by gnomAD">
+##INFO=<ID=flags,Number=.,Type=String,Description="Flags provided by gnomAD to indicate an annotation or something unusual about the data">
+##INFO=<ID=genome_FIN_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Finnish Populations, per gnomAD">
+##INFO=<ID=genome_FIN_af,Number=.,Type=String,Description="Allele Frequency in genomes of Finnish Populations">
+##INFO=<ID=genome_ASJ_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Ashkenazi Jewish Populations, per gnomAD">
+##INFO=<ID=genome_ASJ_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Ashkenazi Jewish Populations, per gnomAD">
+##INFO=<ID=genome_FIN_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Finnish Populations">
+##INFO=<ID=genome_FIN_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Finnish Populations, per gnomAD">
+##INFO=<ID=genome_ASJ_af,Number=.,Type=String,Description="Allele Frequency in genomes of Ashkenazi Jewish Populations">
+##INFO=<ID=genome_AMR_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Latino Populations, per gnomAD">
+##INFO=<ID=genome_AFR_af,Number=.,Type=String,Description="Allele Frequency in genomes of African/African American Populations">
+##INFO=<ID=genome_EAS_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of East Asian Populations">
+##INFO=<ID=genome_AMR_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Latino Populations">
+##INFO=<ID=genome_EAS_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of East Asian Populations, per gnomAD">
+##INFO=<ID=genome_ASJ_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Ashkenazi Jewish Populations">
+##INFO=<ID=genome_NFE_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Non-Finnish European Populations, per gnomAD">
+##INFO=<ID=genome_EAS_af,Number=.,Type=String,Description="Allele Frequency in genomes of East Asian Populations">
+##INFO=<ID=genome_SAS_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of South Asian Populations, per gnomAD">
+##INFO=<ID=genome_OTH_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Other Populations, per gnomAD">
+##INFO=<ID=genome_OTH_af,Number=.,Type=String,Description="Allele Frequency in genomes of Other Populations">
+##INFO=<ID=genome_OTH_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Other Populations, per gnomAD">
+##INFO=<ID=genome_EAS_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous East Asian Populations, per gnomAD">
+##INFO=<ID=genome_SAS_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of South Asian Populations">
+##INFO=<ID=genome_AMR_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Latino Populations, per gnomADgnomAD">
+##INFO=<ID=genome_SAS_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous South Asian Populations, per gnomAD">
+##INFO=<ID=genome_AFR_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous African/African American Populations, per gnomAD">
+##INFO=<ID=genome_AFR_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of African/African American Populations">
+##INFO=<ID=genome_AMR_af,Number=.,Type=String,Description="Allele Frequency in genomes of Latino Populations">
+##INFO=<ID=genome_OTH_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Other Populations">
+##INFO=<ID=genome_AFR_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of African/African American Populations, per gnomAD">
+##INFO=<ID=genome_NFE_af,Number=.,Type=String,Description="Allele Frequency in genomes of Non-Finnish European Populations">
+##INFO=<ID=genome_NFE_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Non-Finnish European Populations, per gnomAD">
+##INFO=<ID=genome_NFE_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Non-Finnish European Populations">
+##INFO=<ID=genome_SAS_af,Number=.,Type=String,Description="Allele Frequency in genomes of South Asian PopulationsEast Asian)European)Non-Finnish European)of Non-Finnish European)subset of Non-Finnish European)Non-Finnish European)European)European)Non-Finnish European)Non-Finnish European)European)Asian)East Asian)Non-Finnish European)Non-Finnish European)of Non-Finnish European)subset of Non-Finnish European)Non-Finnish European)Non-Finnish European)">
+##INFO=<ID=genome_MID_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Middle Eastern Populations, per gnomAD">
+##INFO=<ID=genome_MID_af,Number=.,Type=String,Description="Allele Frequency in genomes of Middle Eastern Populations">
+##INFO=<ID=genome_MID_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Middle Eastern Populations, per gnomAD">
+##INFO=<ID=genome_MID_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Middle Eastern Populations">
+##INFO=<ID=genome_AMI_ac,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of Amish Populations, per gnomAD">
+##INFO=<ID=genome_AMI_af,Number=.,Type=String,Description="Allele Frequency in genomes of Amish Populations">
+##INFO=<ID=genome_AMI_ac_hom,Number=.,Type=String,Description="Count of observed alternate alleles (variant) in genomes of homozygous Amish Populations, per gnomAD">
+##INFO=<ID=genome_AMI_an,Number=.,Type=String,Description="Number of total chromosomes studied (for this variant) in genomes of Amish Populations">
+##INFO=<ID=popmax_genome,Number=.,Type=String,Description="The gnomAD genome population frequency that is most significant with a 95% confidence threshold">
+##INFO=<ID=popmax_population_genome,Number=.,Type=String,Description="The gnomAD population that is most significant (most frequent) in the genome data at 95% confidence">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO

@@ -1,0 +1,5 @@
+model,subset,n_total,n_pos,n_neg,roc_auc,accuracy,precision,sensitivity,specificity,f1,tn,fp,fn,tp
+ML_VotingEnsemble,External-All,3657,1291,2366,0.3465,0.4258,0.3806,0.9985,0.1133,0.5511,268,2098,2,1289
+StackingEnsemble,External-All,3657,1291,2366,0.3739,0.4252,0.3804,0.9992,0.112,0.551,265,2101,1,1290
+ML_VotingEnsemble_Strict,External-All,438,162,276,0.9986,0.9772,0.9471,0.9938,0.9674,0.9699,267,9,1,161
+StackingEnsemble_Strict,External-All,438,162,276,0.9989,0.9703,0.9306,0.9938,0.9565,0.9612,264,12,1,161

@@ -1,0 +1,471 @@
+field_name	category	description	example_value	useful_resources
+AA_Allele_Frequency_ESP	Allele Frequency	Allele frequency in African-American populations, per ESP	0	-
+AFR_Allele_frequency_1000_Genomes	Allele Frequency	Allele frequency in African populations, per 1000 Genomes	0	http://www.internationalgenome.org/faq/which-populations-are-part-your-study/
+AMR_Allele_frequency_1000_Genomes	Allele Frequency	Allele frequency in Admixed American populations, per 1000 Genomes	0.0014	http://www.internationalgenome.org/faq/which-populations-are-part-your-study/
+Allele_Frequency	Allele Frequency	Summary of the allele frequencies from ExAC, 1000 Genomes and ESP	9.415e-05 (ExAC minus TCGA)	-
+Allele_Frequency_ESP	Allele Frequency	Allele frequency in entire data set, per ESP	0.000154	-
+Allele_Origin_ClinVar	Provenance	The genetic origin of the variant for each observation	germline	https://www.ncbi.nlm.nih.gov/projects/clinvar/ClinVarDataDictionary.pdf
+Allele_count_AFR_ExAC	Allele Frequency	Number of chromosomes with this variant in African populations	1	-
+Allele_count_AMR_ExAC	Allele Frequency	Count of observed alternate alleles (variant) in Admixed American/Latino Populations	7	-
+Allele_count_EAS_ExAC	Allele Frequency	Count of observed alternate alleles (variant) in East Asian Populations	0	-
+Allele_count_FIN_ExAC	Allele Frequency	Number of chromosomes with the variant in Finnish populations	0	-
+Allele_count_NFE_ExAC	Allele Frequency	Count of observed alternate alleles (variant) in Non-Finish  Populations	2	-
+Allele_count_OTH_ExAC	Allele Frequency	Number of chromosomes with this variant in Other populations	0	-
+Allele_count_SAS_ExAC	Allele Frequency	Count of observed alternate alleles (variant) in South Asian Populations	0	-
+Allele_count_exome_AFR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of African African American Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_AMR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of Latino Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_ASJ_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of Ashkenazi Jewish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_EAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of East Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_EAS_JPN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_exome_EAS_KOR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_exome_EAS_OEA_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_exome_FIN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of Finnish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_GnomAD	Allele Frequency	Total count of observed alternate alleles (variant) in exomes (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_BGR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_EST_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of Non-Finnish European Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_NWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_ONF_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_SEU_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_exome_NFE_SWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of Swedish populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_exome_OTH_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of Other Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_exome_SAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of South Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_AFR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of African African American Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_AFR_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of African Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_AMI_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Amish Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_AMR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Latino Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_AMR_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Latino Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_ASJ_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Ashkenazi Jewish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_ASJ_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Ashkenazi Jewish Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_EAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of East Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_EAS_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of East Asian Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_EAS_JPN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_genome_EAS_KOR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_genome_EAS_OEA_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_genome_FIN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Finnish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_FIN_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Finnish Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_GnomAD	Allele Frequency	Total count of observed alternate alleles (variant) in genomes (gnomAD 2.1)	-	-
+Allele_count_genome_GnomADv3	Allele Frequency	Total count of observed alternate alleles (variant) in genomes (gnomAD v3.1)	-	-
+Allele_count_genome_MID_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Middle Eastern Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_NFE_BGR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_genome_NFE_EST_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_genome_NFE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Non-Finnish European Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_NFE_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Non-Finnish European Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_NFE_NWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_genome_NFE_ONF_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_genome_NFE_SEU_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_genome_NFE_SWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of Swedish populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_genome_OTH_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Other Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_OTH_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of Other Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_genome_SAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of South Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_genome_SAS_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of South Asian Populations, per gnomAD (gnomAD v3.1)	-	-
+Allele_count_hom_exome_AFR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous African/African American Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_AMR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous Latino Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_ASJ_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous Ashkenazi Jewish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_EAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous East Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_EAS_JPN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_EAS_KOR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_EAS_OEA_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_FIN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous Finnish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_BGR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_EST_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous Non-Finnish European Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_NWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_ONF_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_SEU_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_exome_NFE_SWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the exomes of homozygous Swedish populations (subset of Non-Finnish European)(gnomAD 2.1)	-	-
+Allele_count_hom_exome_OTH_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous Other Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_exome_SAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in exomes of homozygous South Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_AFR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous African/African American Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_AFR_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous African Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_AMI_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Amish Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_AMR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Latino Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_AMR_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Latino Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_ASJ_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Ashkenazi Jewish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_ASJ_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Ashkenazi Jewish Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_EAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous East Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_EAS_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous East Asian Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_EAS_JPN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_EAS_KOR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_EAS_OEA_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_FIN_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Finnish Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_FIN_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Finnish Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_MID_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Middle Eastern Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_NFE_BGR_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_NFE_EST_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_NFE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Non-Finnish European Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_NFE_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Non-Finnish European Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_NFE_NWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_NFE_ONF_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_NFE_SEU_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_NFE_SWE_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in the genomes of homozygous Swedish populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_count_hom_genome_OTH_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Other Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_OTH_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous Other Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_count_hom_genome_SAS_GnomAD	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous South Asian Populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_count_hom_genome_SAS_GnomADv3	Allele Frequency	Count of observed alternate alleles (variant) in genomes of homozygous South Asian Populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_frequency_1000_Genomes	Allele Frequency	Overall allele frequency according to all studied populations, provided by 1000 Genomes	0.000199681	http://www.internationalgenome.org/faq/which-populations-are-part-your-study/
+Allele_frequency_AFR_ExAC	Allele Frequency	Allele frequency in African/African American populations, per ExAC	0.000111	-
+Allele_frequency_AMR_ExAC	Allele Frequency	Allele frequency in Admixed American/Latino populations, per ExAC	0.000628	-
+Allele_frequency_EAS_ExAC	Allele Frequency	Allele frequency in East Asian populations, per ExAC	0	-
+Allele_frequency_ExAC	Allele Frequency	Minor allele frequency, per ExAC (excluding TCGA data)	9.42E-05	-
+Allele_frequency_FIN_ExAC	Allele Frequency	Allele frequency in Finnish populations, per ExAC and separated from European because of an enriched data set	0	-
+Allele_frequency_NFE_ExAC	Allele Frequency	Allele frequency in Non-Finnish European populations, per ExAC (Allele Count/Alle Number)	3.74E-05	-
+Allele_frequency_OTH_ExAC	Allele Frequency	Allele frequency in populations other than those provided, per ExAC	0	-
+Allele_frequency_SAS_ExAC	Allele Frequency	Allele frequency in South Asian populations, per ExAC	0	-
+Allele_frequency_exome_AFR_GnomAD	Allele Frequency	Allele Frequency in exomes of African/African American Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_AMR_GnomAD	Allele Frequency	Allele Frequency in exomes of Latino Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_ASJ_GnomAD	Allele Frequency	Allele Frequency in exomes of Ashkenazi Jewish Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_EAS_GnomAD	Allele Frequency	Allele Frequency in exomes of East Asian Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_EAS_JPN_GnomAD	Allele Frequency	Allele Frequency in the exomes of Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_frequency_exome_EAS_KOR_GnomAD	Allele Frequency	Allele Frequency in the exomes of Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_frequency_exome_EAS_OEA_GnomAD	Allele Frequency	Allele Frequency in the exomes of Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_frequency_exome_FIN_GnomAD	Allele Frequency	Allele Frequency in exomes of Finnish Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_GnomAD	Allele Frequency	Overall allele frequency (for exomes) according to all studied populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_BGR_GnomAD	Allele Frequency	Allele Frequency in the exomes of Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_EST_GnomAD	Allele Frequency	Allele Frequency in the exomes of Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_GnomAD	Allele Frequency	Allele Frequency in exomes of Finnish Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_NWE_GnomAD	Allele Frequency	Allele Frequency in the exomes of Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_ONF_GnomAD	Allele Frequency	Allele Frequency in the exomes of Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_SEU_GnomAD	Allele Frequency	Allele Frequency in the exomes of Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_exome_NFE_SWE_GnomAD	Allele Frequency	Allele Frequency in the exomes of Swedish populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_exome_OTH_GnomAD	Allele Frequency	Allele Frequency in exomes of Other Populations (gnomAD 2.1)	-	-
+Allele_frequency_exome_SAS_GnomAD	Allele Frequency	Allele Frequency in exomes of South Asian Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_AFR_GnomAD	Allele Frequency	Allele Frequency in genomes of African/African American Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_AFR_GnomADv3	Allele Frequency	Allele Frequency in genomes of African Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_AMI_GnomADv3	Allele Frequency	Allele Frequency in genomes of Amish Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_AMR_GnomAD	Allele Frequency	Allele Frequency in genomes of Latino Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_AMR_GnomADv3	Allele Frequency	Allele Frequency in genomes of Latino Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_ASJ_GnomAD	Allele Frequency	Allele Frequency in genomes of Ashkenazi Jewish Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_ASJ_GnomADv3	Allele Frequency	Allele Frequency in genomes of Ashkenazi Jewish Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_EAS_GnomAD	Allele Frequency	Allele Frequency in genomes of East Asian Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_EAS_GnomADv3	Allele Frequency	Allele Frequency in genomes of East Asian Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_EAS_JPN_GnomAD	Allele Frequency	Allele Frequency in the genomes of Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_frequency_genome_EAS_KOR_GnomAD	Allele Frequency	Allele Frequency in the genomes of Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_frequency_genome_EAS_OEA_GnomAD	Allele Frequency	Allele Frequency in the genomes of Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_frequency_genome_FIN_GnomAD	Allele Frequency	Allele Frequency in genomes of Finnish Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_FIN_GnomADv3	Allele Frequency	Allele Frequency in genomes of Finnish Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_GnomAD	Allele Frequency	Overall allele frequency (for genomes) according to all studied populations, per gnomAD (gnomAD 2.1)	-	-
+Allele_frequency_genome_GnomADv3	Allele Frequency	Overall allele frequency (for genomes) according to all studied populations, per gnomAD v3 (gnomAD v3.1)	-	-
+Allele_frequency_genome_MID_GnomADv3	Allele Frequency	Allele Frequency in genomes of Middle Eastern Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_NFE_BGR_GnomAD	Allele Frequency	Allele Frequency in the genomes of Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_genome_NFE_EST_GnomAD	Allele Frequency	Allele Frequency in the genomes of Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_genome_NFE_GnomAD	Allele Frequency	Allele Frequency in genomes of Non-Finnish European Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_NFE_GnomADv3	Allele Frequency	Allele Frequency in genomes of Non-Finnish European Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_NFE_NWE_GnomAD	Allele Frequency	Allele Frequency in the genomes of Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_genome_NFE_ONF_GnomAD	Allele Frequency	Allele Frequency in the genomes of Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_genome_NFE_SEU_GnomAD	Allele Frequency	Allele Frequency in the genomes of Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_genome_NFE_SWE_GnomAD	Allele Frequency	Allele Frequency in the genomes of Swedish populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_frequency_genome_OTH_GnomAD	Allele Frequency	Allele Frequency in genomes of Other Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_OTH_GnomADv3	Allele Frequency	Allele Frequency in genomes of Other Populations (gnomAD v3.1)	-	-
+Allele_frequency_genome_SAS_GnomAD	Allele Frequency	Allele Frequency in genomes of South Asian Populations (gnomAD 2.1)	-	-
+Allele_frequency_genome_SAS_GnomADv3	Allele Frequency	Allele Frequency in genomes of South Asian Populations (gnomAD v3.1)	-	-
+Allele_number_AFR_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in African/African American populations 	8978	-
+Allele_number_AMR_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in Admixed American/Latino populations 	11154	-
+Allele_number_EAS_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in East Asian populations 	7818	-
+Allele_number_FIN_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in Finnish populations	6584	-
+Allele_number_NFE_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in Non-Finnish European populations 	53530	-
+Allele_number_OTH_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in populations other than those provided, per ExAC	694	-
+Allele_number_SAS_ExAC	Allele Frequency	Number of total chromosomes studied (for this variant) in South Asian populations	16260	-
+Allele_number_exome_AFR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of African/African American Populations (gnomAD 2.1)	-	-
+Allele_number_exome_AMR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of Latino Populations (gnomAD 2.1)	-	-
+Allele_number_exome_ASJ_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of Ashkenazi Jewish Populations (gnomAD 2.1)	-	-
+Allele_number_exome_EAS_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of East Asian Populations (gnomAD 2.1)	-	-
+Allele_number_exome_EAS_JPN_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_number_exome_EAS_KOR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_number_exome_EAS_OEA_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_number_exome_FIN_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of Finnish Populations (gnomAD 2.1)	-	-
+Allele_number_exome_GnomAD	Allele Frequency	Total number of total chromosomes studied (for this variant) in exomes (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_BGR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_EST_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of Non-Finnish European Populations (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_NWE_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_ONF_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_SEU_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_exome_NFE_SWE_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the exomes of Swedish populations (subset of Non-Finnish European)(gnomAD 2.1)	-	-
+Allele_number_exome_OTH_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of Other Populations (gnomAD 2.1)	-	-
+Allele_number_exome_SAS_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in exomes of South Asian Populations (gnomAD 2.1)	-	-
+Allele_number_genome_AFR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of African/African American Populations (gnomAD 2.1)	-	-
+Allele_number_genome_AFR_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of African Populations (gnomAD v3.1)	-	-
+Allele_number_genome_AMI_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Amish Populations (gnomAD v3.1)	-	-
+Allele_number_genome_AMR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Latino Populations (gnomAD 2.1)	-	-
+Allele_number_genome_AMR_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Latino Populations (gnomAD v3.1)	-	-
+Allele_number_genome_ASJ_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Ashkenazi Jewish Populations (gnomAD 2.1)	-	-
+Allele_number_genome_ASJ_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Ashkenazi Jewish Populations (gnomAD v3.1)	-	-
+Allele_number_genome_EAS_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of East Asian Populations (gnomAD 2.1)	-	-
+Allele_number_genome_EAS_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of East Asian Populations (gnomAD v3.1)	-	-
+Allele_number_genome_EAS_JPN_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Japanese populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_number_genome_EAS_KOR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Korean populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_number_genome_EAS_OEA_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Other East Asian populations (subset of East Asian) (gnomAD 2.1)	-	-
+Allele_number_genome_FIN_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Finnish Populations (gnomAD 2.1)	-	-
+Allele_number_genome_FIN_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Finnish Populations (gnomAD v3.1)	-	-
+Allele_number_genome_GnomAD	Allele Frequency	Total number of total chromosomes studied (for this variant) in genomes (gnomAD 2.1)	-	-
+Allele_number_genome_GnomADv3	Allele Frequency	Total number of total chromosomes studied (for this variant) in genomes (gnomAD v3.1)	-	-
+Allele_number_genome_MID_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Middle Eastern Populations (gnomAD v3.1)	-	-
+Allele_number_genome_NFE_BGR_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Bulgarian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_genome_NFE_EST_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Estonian populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_genome_NFE_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Non-Finnish European Populations (gnomAD 2.1)	-	-
+Allele_number_genome_NFE_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Non-Finnish European Populations (gnomAD v3.1)	-	-
+Allele_number_genome_NFE_NWE_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Northwestern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_genome_NFE_ONF_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Other Non-Finnish European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_genome_NFE_SEU_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Southern European populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_genome_NFE_SWE_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in the genomes of Swedish populations (subset of Non-Finnish European) (gnomAD 2.1)	-	-
+Allele_number_genome_OTH_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Other Populations (gnomAD 2.1)	-	-
+Allele_number_genome_OTH_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of Other Populations (gnomAD v3.1)	-	-
+Allele_number_genome_SAS_GnomAD	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of South Asian Populations (gnomAD 2.1)	-	-
+Allele_number_genome_SAS_GnomADv3	Allele Frequency	Number of total chromosomes studied (for this variant) in genomes of South Asian Populations (gnomAD v3.1)	-	-
+Allele_origin_ENIGMA	Provenance	Classification of variant origin, either germline or somatic	Germline	-
+Alt	Nomenclature	The nucleotide(s) that has changed in this variant	C	-
+Assertion_method_ENIGMA	Provenance	citation or URL describing the method and criteria used to make assertions of clinical significance	ENIGMA BRCA1/2 Classification Criteria (2015)	-
+Assertion_method_citation_ENIGMA	Provenance	Publication that describes the assertion method in more detail	https://submit.ncbi.nlm.nih.gov/ft/byid/hxnfuuxx/enigma_rules_2015-03-26.pdf	-
+BIC_Nomenclature	Nomenclature	Variant name according to BIC Nomenclature, which predates HGVS nomenclature and thus follows a different format	5277A>G	-
+BX_ID_1000_Genomes	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	2783	-
+BX_ID_BIC	Internal	Arbitrary, unique identifiers for BIC submissions used by BRCA Exchange for the purpose of variant aggregation	159,151,590,615,917,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000	-
+BX_ID_ClinVar	Internal	List of arbitrary, unique identifiers for ClinVar submissions used by BRCA Exchange for the purpose of variant aggregation	28,107,281,152,811,400,000,000,000,000,000,000,000,000,000,000,000	-
+BX_ID_ENIGMA	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	6981	-
+BX_ID_ENIGMA_BRCA12_Functional_Assays	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	6981	-
+BX_ID_ESP	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	461	-
+BX_ID_ExAC	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	2281	-
+BX_ID_GnomAD	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation (gnomAD v3.1)	-	-
+BX_ID_GnomADv3	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation (gnomAD v3.1)	-	-
+BX_ID_LOVD	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	22209,22208,22210,22211	-
+BX_ID_exLOVD	Internal	Arbitrary, unique identifier used by BRCA Exchange for the purpose of variant aggregation	162	-
+BayesDel_nsfp33a_noAF	Evidence	BayesDel score, computed without allele frequency	0.55	-
+CA_ID	Nomenclature	ClinGen Allele Registry canonical ID  CA247478059	-	-
+CBDCA_fClass_Ikegami_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on carboplatin (CBDCA) drug sensitivyt, Ikegami et al, 2020	-	-
+CIDomainInRegionFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+Case_control_LR_exLOVD	Evidence	Log ratio estimated from analysis of matched case (diagnosed with cancer) and control (unaffected by cancer) patients. From ExUV. 2.6741E	-	-
+Cell_Survival_Biwas_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on cell survival in the HAT medium, Biwas et al, 2020	-	-
+Chr	Nomenclature	The chromosome on which the variant is found	17	-
+Chromosomal_Variant_ENIGMA_BRCA12_Functional_Assays	#SKIP	-	-	-
+Cisplatin_Bouwman2_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on Cisplatin drug sensitivity, Bouwman et al, 2020	-	-
+Cisplatin_Mesman_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant to Cisplatin drug sensitivity, Mesman et al, 2019	-	-
+Classification_LOVD	Clinical Significance	classification of variant based on clinical consequences, preferably using standardised criteria	pathogenic	-
+ClinVarAccession_ENIGMA	Nomenclature	Accession corresponding to ENIGMA's submission to ClinVar	SCV000244390.1	-
+Clinical_Significance_ClinVar	Clinical Significance	Clinical Significance(s) provided by ClinVar; relate to variant clinical classification from individual submitters to ClinVar	Benign,Uncertain_significance,Likely_benign	-
+Clinical_classification_BIC	Clinical Significance	Status of the clinical classification, as reported to BIC	Pending	-
+Clinical_importance_BIC	Clinical Significance	Clinical significance as reported to BIC	unknown	-
+Clinical_significance_ENIGMA	Clinical Significance	variant’s clinical classification and supporting information as provided by ENIGMA expert panel review	Benign	-
+Clinical_significance_citations_ENIGMA	Provenance	Publication in which the clinical significance was determined	PMID:21990134	-
+Co_occurrence_LR_exLOVD	Evidence	Log ratio describing the likelihood of variant pathogenicity given variant co-occurrence data	3.09	-
+Collection_method_ENIGMA	Provenance	The method used to collect the data that supports the assertion of clinical significance	Curation	-
+Combined_prior_probablility_exLOVD	Evidence	Prior probability of variant pathogenicity from sequence data, considering protein and splicing impact	0.03	-
+Comment_on_clinical_significance_ENIGMA	Clinical Significance	Comments on the derivation of the IARC class, provided by ENIGMA	IARC class based on posterior probability from multifactorial likelihood analysis, thresholds for class as per Plon et al. 2008 (PMID: 18951446). Class 1 based on posterior probability = 0.000000000000344	-
+Complementation_Mesman_ENIGMA_BRCA12_Functional_Assays	Evidence	Indicates whether the variant was able to complement the phenotype induced by loss of endogenous BRCA2, Mesman et al, 2019	-	-
+Condition_ID_type_ENIGMA	Provenance	Ontology used by ENIGMA for describing phenotypic conditions	OMIM	https://www.omim.org/about
+Condition_ID_value_ENIGMA	Provenance	Phenotypic condition that ENIGMA classifies variants against	BREAST-OVARIAN CANCER, FAMILIAL, SUSCEPTIBILITY TO, 1; BROVCA1 (604370)	-
+Condition_category_ENIGMA	Provenance	Category of phenotypic condition relating to ENIGMA classificaiton	Disease	-
+Control_Group_Petitalot_ENIGMA_BRCA12_Functional_Assays	Evidence	Indicates whether the variant was part of a control group of either causal or neutral variants, Petitalot et al, 2019	-	-
+Created_date_LOVD	Provenance	The date that variant data was first submitted to LOVD.	2018-04-02 11:41:21,2019-03-11 21:42:51,2018-01-15 20:58:59,2014-02-03 22:13:57,2015-10-08 12:00:00	-
+DBID_LOVD	Provenance	ID given to the variant by LOVD. This ID is variant-specific, but not submitter-specific. BRCA1_001192	-	-
+DP_AG_spliceAI	Evidence	The location of acceptor gain relative to variant position in the pre-mRNA transcript (positive values are upstream of the variant, negative values are downstream)	0.0	-
+DP_AL_spliceAI	Evidence	The location of acceptor loss relative to variant position in the pre-mRNA transcript (positive values are upstream of the variant, negative values are downstream)	0.0	-
+DP_DG_spliceAI	Evidence	The location of donor gain relative to variant position in the pre-mRNA transcript (positive values are upstream of the variant, negative values are downstream)	0.0	-
+DP_DL_spliceAI	Evidence	The location of donor loss relative to variant position in the pre-mRNA transcript (positive values are upstream of the variant, negative values are downstream)	0.0	-
+DRGFP_Bouwman2_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant in a direct-repeat GFP homologous recombination DNA repair, Bouwman et al, 2020	-	-
+DS_AG_spliceAI	Evidence	The highest delta score of a variant for acceptor gain, ranging from 0 to 1 and can be interpreted as the probability that the variant affects splicing at any position within a window around it	0.0	-
+DS_AL_spliceAI	Evidence	The highest delta score of a variant for acceptor loss, ranging from 0 to 1 and can be interpreted as the probability that the variant affects splicing at any position within a window around it	0.0	-
+DS_DG_spliceAI	Evidence	The highest delta score of a variant for donor gain, ranging from 0 to 1 and can be interpreted as the probability that the variant affects splicing at any position within a window around it	0.0	-
+DS_DL_spliceAI	Evidence	The highest delta score of a variant for donor loss, ranging from 0 to 1 and can be interpreted as the probability that the variant affects splicing at any position within a window around it	0.0	-
+DateSignificanceLastEvaluated_ClinVar	Provenance	List of the dates the clinical significance of the variant was last evaluated (not the date that a patient was evaluated).	1999-12-30,2015-08-10,2018-01-03,2015-03-10,2014-11-18,2008-11-14,2017-07-28,2015-09-25,2014-02-21,2015-09-21	-
+Date_Last_Updated_ClinVar	Provenance	List of the dates the record was last updated in ClinVar.	2018-04-19,2018-04-09,2018-11-13,2018-11-03,2018-06-30,2016-10-05,2018-08-29	-
+Date_last_evaluated_ENIGMA	Clinical Significance	If applicable, date on which the clinical significance of the variant was last evaluated by ENIGMA	8/10/15	-
+Discordant	Clinical Significance	(Deprecated) Indicates if there are discordant clinical significance interpretations for this variant	Concordant	-
+Drug_Sensitivity_Biwas_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on drug sensitivity, Biwas et al, 2020	-	-
+EAS_Allele_frequency_1000_Genomes	Allele Frequency	Allele frequency in East Asian populations, per 1000 Genomes	0	http://www.internationalgenome.org/faq/which-populations-are-part-your-study/
+EA_Allele_Frequency_ESP	Allele Frequency	Allele frequency in European-American populations, per ESP	0.000233	-
+EUR_Allele_frequency_1000_Genomes	Allele Frequency	Allele frequency in European populations, per 1000 Genomes	0	http://www.internationalgenome.org/faq/which-populations-are-part-your-study/
+Edited_date_LOVD	Provenance	Information gathered about variant's impact, provided by LOVD	2016-08-05 14:13:49,2018-04-02 11:41:21,2019-03-11 21:42:51,2019-12-04 15:24:38,2017-08-18 17:34:03	-
+Ethnicity_BIC	Population	Ethnicity of probands with the variant, as reported to BIC	Latin American/Caribbean	-
+Flags_GnomAD	Remarks	Flags provided by gnomAD to indicate an annotation or something unusual about the data	-	-
+Flags_GnomADv3	-	#COPY	Flags provided by gnomAD to indicate an annotation or something unusual about the data (gnomAD v3.1)	-
+Functional_Enrichment_Score_Findlay_ENIGMA_BRCA12_Functional_Assays	Evidence	Score reflecting the impact of the variant on cell survivial, Findlay et al, 2018	-	-
+Gene_Symbol	Nomenclature	HUGO symbol for the gene containing the variant	BRCA1	-
+Genetic_origin_LOVD	Provenance	LOVD record type	Unknown,CLASSIFICATION record,Germline,SUMMARY record	-
+Genomic_Coordinate_hg37	Nomenclature	(Deprecated) Genomic coordinate of the variant in the hg37 genome build	-	-
+Genomic_Coordinate_hg38	Nomenclature	Genomic coordinate of the variant in the hg38 genome build	chr17:43063368:T>C	-
+Genomic_HGVS_37	Nomenclature	HGVS representation of the variant relative to the GRCh37 genome   NC_000017.10:g.41277492T>G	-	-
+Genomic_HGVS_38	Nomenclature	HGVS representation of the variant relative to the GRCh38 genome   NC_000017.11:g.43125475T>G	-	-
+Germline_or_Somatic_BIC	Provenance	Whether the variant was in the germline or arose somatically	G	-
+HAT_DS_Score_Biwas_ENIGMA_BRCA12_Functional_Assays	Evidence	Overall score reflecting both cell survival and drug sensitivity, Biwas et al, 2020	-	-
+HDR_Mesman_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on homolgous DNA repair, Mesman et al, 2019	-	-
+HDR_Richardson_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on homolous DNA repair, Richardson et al, 2021	-	-
+HGVS_Nucleotide_ENIGMA_BRCA12_Functional_Assays	Nomenclature	HGVS variant alias which references the nucleotide change based on the location in the coding DNA, not the genomic DNA	-	-
+HGVS_Protein	Nomenclature	The predicted protein-level change (if any) that would be introduced by the genomic variant.	p.(Thr1720Ala)	-
+HGVS_RNA	Nomenclature	HGVS RNA variant nomenclature	-	-
+HGVS_cDNA	Nomenclature	HGVS variant alias which references the nucleotide change based on the location in the coding DNA, not the genomic DNA	c.5158A>G	-
+HGVS_cDNA_GnomAD	Nomenclature	HGVS variant alias which references the nucleotide change based on the location in the coding DNA, not the genomic DNA	-	-
+HGVS_cDNA_GnomADv3	-	#SKIP	HGVS variant alias which references the nucleotide change based on the location in the coding DNA, not the genomic DNA (gnomAD v3.1)	-
+HGVS_cDNA_LOVD	Nomenclature	LOVD variant identifer in HGVS cDNA nomenclature	NM_007294.3:c.131G>A	-
+Hg37_End	Nomenclature	End coordinate in the Hg37 build	-	-
+Hg37_Start	Nomenclature	Start coordinate in the Hg37 build	-	-
+Hg38_End	Nomenclature	End coordinate in the Hg38 build	43063368	-
+Hg38_Start	Nomenclature	Start coordinate in the Hg38 build	43063368	-
+Homozygous_count_AFR_ExAC	Allele Frequency	Number of homozygotes with the variant in African populations	0	-
+Homozygous_count_AMR_ExAC	Allele Frequency	Number of homozygotes with the allele in Admixed American/Latino Populations	0	-
+Homozygous_count_EAS_ExAC	Allele Frequency	Number of homozygotes with hte variant in East Asian populations	0	-
+Homozygous_count_FIN_ExAC	Allele Frequency	Number of homozgotes with the allele in Finnish populations	0	-
+Homozygous_count_NFE_ExAC	Allele Frequency	Number of homozygotes with the allele in Non-Finnish European populations	0	-
+Homozygous_count_OTH_ExAC	Allele Frequency	Number of homozygotes with the allele in Other Populations	0	-
+Homozygous_count_SAS_ExAC	Allele Frequency	Number of homozygotes with the allele in South Asian Populations	0	-
+IARC_class_exLOVD	Evidence	IARC class corresponding the the posterior probability	1 - Not pathogenic or of no clinical significance	-
+Individuals_LOVD	Provenance	The number of individuals the variant has been observed in, per submission. The individuals field does not account for all LOVD data on a variant, but accounts for the number of individuals observed by the submitter.	7	-
+Literature_citation_BIC	Provenance	Literature citation pertaining to the variant, from BIC	1995.,Plummer et al,-, Hum Mol Genet 4:1989-1991	-
+Literature_source_exLOVD	Provenance	Literature reference for the BRCA ExUV /exLOVD data analyses 	Easton et al. 2007	-
+Max_Allele_Frequency	Allele Frequency	(Deprecated) Largest single allele frequency from each of ExAC, 1000 Genomes and ESP	-	-
+Method_ClinVar	Provenance	Method via which the ClinVar submitter collected data on the variant	curation,clinical_testing	-
+Minor_allele_frequency_percent_ESP	Allele Frequency	Percent minor allele frequency for EA, AA, and overall, from ESP	0.0233,0.0,0.0154	-
+Missense_analysis_prior_probability_exLOVD	Evidence	Prior probability of variant pathogenicity from sequence data, considering protein impact only	0.03	-
+Mutation_type_BIC	Provenance	Type of mutation, as reported to BIC	M	-
+Niraparif_fClass_Ikegami_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on Nirapaif drug sensitivty, Ikegami et al, 2020	-	-
+Number_of_family_member_carrying_mutation_BIC	Allele Frequency	Observations of the number of family members with the variant, as reported to BIC	4	-
+Olaparib_Bouwman2_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on Olaparib drug sensitivity, Bouwman et al, 2020	-	-
+Olaparib_fClass_Ikegami_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on Olaparib drug sensitivity, Ikegami et al, 2020	-	-
+Pathogenicity_all	Clinical Significance	Variant pathogenicity as displayed in the Detail view	Benign(ENIGMA); Benign,Uncertain_significance,Likely_benign (ClinVar); Pending (BIC)	-
+Pathogenicity_expert	Clinical Significance	Variant pathogenicity as displayed in the Summary view	Benign / Little Clinical Significance	-
+Pathology_LR_exLOVD	Evidence	likelihood ratio estimated from tumor pathology data from cancer patients who carry the variant. From ExUV  3.73	-	-
+Patient_nationality_BIC	Population	Nationality of observed patients as reported to BIC	Western Europe,-,Dutch?	-
+Pos	Nomenclature	The position of the variant, per _____ nomenclature	43063368	-
+Posterior_probability_exLOVD	Evidence	Posterior probability of variant pathogenicity, from multifactorial analysis	0	-
+Protein_Change	Nomenclature	A shortened abbreviation of the HGVS Protein alias using one-letter abbreviation for amino acids.	T1720A	-
+Provisional_Evidence_Code_Bioinfo	-	 #SKIP	The provisional ACMG bioinformatic evidence code, by the VCEP rules  N/A	-
+Provisional_Evidence_Code_Popfreq	Evidence #COPY	PM2_Supporting (met)	-	-
+Provisional_Evidence_Description_Bioinfo	 Evidence	Details on how the provisional ACMG bioinformatic evidence code was determined	-	-
+Provisional_Evidence_Description_Popfreq	 #Copy	-	-	-
+RNA_Class_Findlay_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' assessment of the impact of the variant on RNA production, Findlay et al, 2018	-	-
+RNA_LOVD	Nomenclature	LOVD variant identifier in HGVS RNA nomenclature	r.(?)	-
+RNA_Score_Findlay_ENIGMA_BRCA12_Functional_Assays	Evidence	Score reflecting the impact of the variant on RNA production, Findlay et al, 2018	-	-
+Ref	Nomenclature	The nucleotide(s) that is in the reference sequence at this position	T	-
+Reference_Sequence	Nomenclature	transcript identifier used to keep track of different transcripts submitted to databases such as RefSeq; carried over to ClinVar	NM_007294.3	-
+Remarks_LOVD	Provenance	remarks regarding variant described	thresholds for class as per Plon 2008 (PMID:18951446). Class 5 based on posterior probability = 1,IARC class based on posterior probability from multifactorial likelihood analysis,VKGL data sharing initiative Nederland	-
+Result_Biwas_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' interpretation of the functional impact of the variant, Biwas et al, 2020	-	-
+Result_Bouwman1_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' overall interpretation of the functional impact of the variant, Bouwman et al, 2013	-	-
+Result_Bouwman2_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' overall interpretation of the functional impact of the variant, Bouwman et al, 2020	-	-
+Result_Fernandes_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' interpretation of the overall functional impact of the variant, Fernandes et al, 2019	-	-
+Result_Findlay_ENIGMA_BRCA12_Functional_Assays	Evidence	Overall authors' interpretation of the functional impact of the variant, Findlay et al, 2018	-	-
+Result_Ikegami_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' interpretation on the functional impact of the variant, Ikegami et al, 2020	-	-
+Result_Mesman_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' overall interpretation on the functional impact of the variant, Mesman et al, 2019	-	-
+Result_Petitalot_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' interpretation of the functional impact of the variant, Petitalot et al, 2019	-	-
+Result_Richardson_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' interpretation of the functional impact of the variant, Richardson et al, 2021	-	-
+Result_Starita_ENIGMA_BRCA12_Functional_Assays	Evidence	Authors' interpretation on the functional impact of the variant, Starita et al, 2018	-	-
+Rucaparib_fClass_Ikegami_ENIGMA_BRCA12_Functional_Assays	Evidence	Impact of the variant on Rucaparib drug sensitivity, Ikegami et al, 2020	-	-
+SAS_Allele_frequency_1000_Genomes	Allele Frequency	Allele frequency in Southeast Asian Populations, per 1000 Genomes	0	http://www.internationalgenome.org/faq/which-populations-are-part-your-study/
+SCV_ClinVar	Nomenclature	List of ClinVar accessions for each submitted assertion	SCV000244390,SCV000743378,SCV000145365,SCV000744593,SCV000109408,SCV000076849,SCV000167319,SCV000226798,SCV000591588,SCV000213306	-
+SCV_Version_ClinVar	Nomenclature	Version numbers of ClinVar accessions.  See SCV_ClinVar.	1,1,1,1,2,7,11,4,1,3	-
+Segregation_LR_exLOVD	Evidence	Log ratio describing the likelihood of variant pathogenicity, given co-segregation data	0.00001	-
+Selection_Bouwman1_ENIGMA_BRCA12_Functional_Assays	Evidence	Indicates whether the variant was designated as a neutral control, deleterious control, artificial, or VUS: Bouwman et al, 2013	-	-
+Source	Provenance	One or more labs, repositories, consortiums, or other entities who reported data for the variant (does not include Submitters to ClinVar)	ENIGMA,ClinVar,LOVD,ESP, BIC,1000_Genomes,ExAC,gnomAD,exLOVD	-
+Source_URL	Provenance	URL for the original source of the data	http://hci-exlovd.hci.utah.edu/variants.php?select_db=BRCA1&action=search_all&search_Variant%2FDNA=c.5158A%3EG, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000244390, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000743378, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000145365, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000744593, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000109408, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000076849, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000167319, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000226798, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000591588, http://www.ncbi.nlm.nih.gov/clinvar/?term=SCV000213306	-
+Submitter_ClinVar	Provenance	This field provides the name of the submitting organization	Genome_Diagnostics_Laboratory,Erasmus_Medical_Center,DNA_and_Cytogenetics_Diagnostics_Unit,Breast_Cancer_Information_Core_(BIC)_(BRCA1),Ambry_Genetics,Eurofins_Clinical_Diagnostics,GeneDx,Invitae,Sinai_Health_System,University_Medical_Center_Utrecht,Evidence-based_Network_for_the_Interpretation_of_Germline_Mutant_Alleles_(ENIGMA),EGL_Genetic_Diagnostics,Department_of_Pathology_and_Laboratory_Medicine,Sharing_Clinical_Reports_Project_(SCRP)	-
+Submitters_LOVD	Provenance	The name(s) of the researcher, research group, or individual who submitted the variant data to LOVD.	Johan den Dunnen (Rotterdam,BE),AU),VKGL-NL (Nijmegen,NL),ENIGMA consortium (Brisbane,Erik Teugels (Brussel	-
+Sum_family_LR_exLOVD	Evidence	Log ratio describing the likelihood of variant pathogenicity given family history data	5.89E-07	-
+Synonyms	Nomenclature	Alternate names for this variant	NM_007294.3.c.5158A>G,T1720A,5277A>G,NC_000017.11.g.43063368T>C,LRG_292.g.154616A>G,NG_005905.2.g.154616A>G,P38398.p.Thr1720Ala,LRG_292p1.p.Thr1720Ala,p.Thr1720Ala,p.T1720A.ACC>GCC,NC_000017.10.g.41215385T>C,NR_027676.1.n.5294A>G,p.T1720A,U14680.1.n.5277A>G,LRG_292t1.c.5158A>G,NM_007294.2:c.5158A>G,NM_007300.3:c.5221A>G,NM_007299.3:c.1846A>G,NM_007298.3:c.1846A>G,NM_007297.3:c.5017A>G,U14680.1:c.5270A>G	-
+URL_ENIGMA	Reference	Evidence URL that helped informed ENIGMA interpretation	http://hci-exlovd.hci.utah.edu/variants.php?select_db=BRCA1&action=search_all&search_Variant%2FDNA=c.5158A%3EG	-
+VR_ID	Nomenclature	The digest representing the variant (in GRCh38 genomic coordinates) by the GA4GH Variant Representation Standard	ga4gh:VA.kVvzAwHx3AlCzQ8u6b7J9bLNuxKcSnUr	-
+Variant_effect_LOVD	Clinical Significance	Symbolic nomenclature to represent the effect of the variant on the function of the protein, in Submitter/Curator (R/C) format	+/+,+/.	-
+Variant_frequency_LOVD	Provenance	Observed frequency of the variant as reported to LOVD by the submitter.  Expressed as allele counts (observations of variant/total observations)	1/8085 cases	-
+Variant_id_GnomAD	Internal	Identifier provided by gnomAD	-	-
+Variant_id_GnomADv3	-	#SKIP	Identifier provided by gnomAD (gnomAD v3.1)	-
+altDeNovoAccMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-1.93	-
+altDeNovoAccSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	GGTGGCCCAGTCTATTAAAGAAA	-
+altDeNovoAccZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-4.074069368	-
+altDeNovoDonorMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-4.57	-
+altDeNovoDonorSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	TAGGGGTGG	-
+altDeNovoDonorZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-5.370594282	-
+altRefAccMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+altRefAccSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+altRefAccZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+altRefDonorMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+altRefDonorSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+altRefDonorZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+applicableEnigmaClass	Clinical Significance	IARC class that corresponds to the applicable prior	class_2	-
+applicablePrior	Evidence	Final value for the In Silico Probability of Pathogenicity	0.03	https://brcaexchange.org/help#in-silico-prior-probabilities-of-pathogenicity
+change_type	Internal	type of change with respect to last release	changed_information	-
+closestAccAltMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+closestAccAltSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+closestAccAltZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+closestAccExonStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	20	-
+closestAccGenomicSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	g.43063374	-
+closestAccIntronStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+closestAccRefMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	8.78	-
+closestAccRefSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	CTTTTCTATGATCTCTTTAGGGG	-
+closestAccRefZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0.3267055187	-
+closestAccTranscriptSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	c.5153-1	-
+closestDonorAltMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+closestDonorAltSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+closestDonorAltZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+closestDonorExonStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+closestDonorGenomicSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	g.43063332	-
+closestDonorIntronStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	3	-
+closestDonorRefMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	11.08	-
+closestDonorRefSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	GAGGTAAGT	-
+closestDonorRefZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	1.349040323	-
+closestDonorTranscriptSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	c.5193+1	-
+deNovoAccAltGreaterClosestAltFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+deNovoAccAltGreaterClosestRefFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+deNovoAccAltGreaterRefFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	1	-
+deNovoAccExonStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	20	-
+deNovoAccFrameshiftFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+deNovoAccGenomicSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	g.43063353	-
+deNovoAccIntronStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+deNovoAccPrior	Internal	Intermediate value to determine splice-level estimation fro the In Silico Probability of Pathogenicity	-	https://brcaexchange.org/about/insilicoScoring
+deNovoAccTranscriptSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	c.5173	-
+deNovoAccVarLength	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	1	-
+deNovoAccVarStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	4	-
+deNovoDonorAltGreaterClosestAltFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+deNovoDonorAltGreaterClosestRefFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+deNovoDonorAltGreaterRefFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	1	-
+deNovoDonorExonStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+deNovoDonorFrameshiftFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	1	-
+deNovoDonorGenomicSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	g.43063373	-
+deNovoDonorIntronStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	3	-
+deNovoDonorPrior	Evidence	Intermediate value to determine splice-level estimation fro the In Silico Probability of Pathogenicity	0.02	https://brcaexchange.org/about/insilicoScoring
+deNovoDonorTranscriptSplicePos	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	c.5153	-
+deNovoDonorVarLength	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	1	-
+deNovoDonorVarStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	8	-
+faf95_popmax_exome_GnomAD	Allele Frequency	The gnomAD exome population frequency that is most significant with a 95% confidence threshold (gnomAD 2.1)	-	-
+faf95_popmax_genome_GnomAD	Allele Frequency	The gnomAD genome population frequency that is most significant with a 95% confidence threshold (gnomAD 2.1)	-	-
+faf95_popmax_genome_GnomADv3	Allele Frequency	The gnomAD genome population frequency that is most significant with a 95% confidence threshold (gnomAD v3.1)	-	-
+faf95_popmax_population_exome_GnomAD	Allele Frequency	The gnomAD population that is most significant (most frequent) in the exome data at 95% confidence (gnomAD 2.1)	-	-
+faf95_popmax_population_genome_GnomAD	Allele Frequency	The gnomAD population that is most significant (most frequent) in the genome data at 95% confidence (gnomAD 2.1)	-	-
+faf95_popmax_population_genome_GnomADv3	Allele Frequency	"95% confidence interval on the most significant gnomAD population frequenc (gnomAD v3.1)"""	-	-
+frameshiftFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+inExonicPortionFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+isDivisibleFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+lowMESFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+mupit_structure	Internal	Indicates the three-dimensional protein structure that the variant can be visualized within, with MuPIT	1t15	-
+proteinPrior	Evidence	Protein-level estimation for the In Silico Probability of Pathogenicity	0.03	https://brcaexchange.org/about/insilicoScoring
+pyhgvs_Genomic_Coordinate_37	Nomenclature	HGVS variant alias which references the nucleotide in genomic DNA, per the GRCh37 genome build	chr17:g.41215385:T>C	https://brcaexchange.org/help#variant-naming-demystified
+pyhgvs_Genomic_Coordinate_38	Nomenclature	HGVS variant alias which references the nucleotide in genomic DNA, per the GRCh38 genome build	chr17:g.43063368:T>C	https://brcaexchange.org/help#variant-naming-demystified
+pyhgvs_Hg37_End	Nomenclature	Ending position in Hg37 build according to HGVS nomenclature	41215385	https://brcaexchange.org/help#variant-naming-demystified
+pyhgvs_Hg37_Start	Nomenclature	Starting position in Hg37 build according to HGVS nomenclature	41215385	https://brcaexchange.org/help#variant-naming-demystified
+pyhgvs_Protein	Nomenclature	HGVS protein nomenclature	NP_009225.1:p.(Thr1720Ala)	https://brcaexchange.org/help#variant-naming-demystified
+pyhgvs_cDNA	Nomenclature	HGVS variant alias which references the nucleotide change based on the location in the coding DNA, not the genomic DNA	NM_007294.3:c.5158A>G	https://brcaexchange.org/help#variant-naming-demystified
+refAccExonStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refAccIntronStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refAccPrior	Evidence	Intermediate value to determine splice-level estimation fro the In Silico Probability of Pathogenicity	-	https://brcaexchange.org/about/insilicoScoring
+refAccVarLength	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refAccVarStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refDeNovoAccMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-2.8	-
+refDeNovoAccSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	GGTGACCCAGTCTATTAAAGAAA	-
+refDeNovoAccZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-4.431555283	-
+refDeNovoDonorMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-5.48	-
+refDeNovoDonorSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	TAGGGGTGA	-
+refDeNovoDonorZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-5.761320639	-
+refDonorExonStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refDonorIntronStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refDonorPrior	Evidence	Intermediate value to determine splice-level estimation fro the In Silico Probability of Pathogenicity	-	https://brcaexchange.org/about/insilicoScoring
+refDonorVarLength	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refDonorVarStart	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refRefAccMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refRefAccSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refRefAccZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refRefDonorMES	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refRefDonorSeq	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+refRefDonorZ	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+result_spliceai	Evidence	The maximum of four delta scores (DS_AG, DS_AL, DS_DG, DS_DL) is used as basis for spliceogenicity predictions	0.0	-
+spliceFlag	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+spliceRescue	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	-	-
+spliceSite	Internal	Intermediate position, sequence, or value used in In Silico Prior Probability calculations	0	-
+varConsequences	Nomenclature	Variant consequences, pulled from Ensembl's Variant Effect Predictor	missense_variant	https://useast.ensembl.org/info/genome/variation/prediction/predicted_data.html#consequence_type_table
+varLoc	Evidence	Indicates whether a variant is in a clinically important domain, exon, intron, or splice-relevant position	CI_domain_variant	-
+varType	Evidence	Indicates the type of variant in terms of substitution, deletion, missense, etc. 	substitution	-

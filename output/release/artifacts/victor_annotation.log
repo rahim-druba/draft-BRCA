@@ -1,0 +1,911 @@
+running in image brcachallenge/victor:0.1
+calling run annotation /tmp/my_input.vcf and /opt/victor/wdir
+copying /tmp/my_input.vcf
+-rw-r--r-- 1 1007 999 2835414 Nov 18 11:42 /tmp/my_input.vcf
+slurm.annotate: current directory is /opt/victor/wdir
+slurm.annotate: VICTOR_GENOME=GRCh38 obtained from /opt/victor/wdir/input.vcf.gz
+slurm.annotate: VICTOR_GSUB= obtained from /opt/victor/wdir/input.vcf.gz
+34: Read parameters from /opt/victor/VICTOR/etc/par.txt
+34: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+slurm.annotate: JOB_DIR=/opt/victor/wdir
+slurm.annotate: VICTOR_PATH=/opt/victor/VICTOR
+slurm.annotate: GENOME_NAME=GRCh38
+slurm.annotate: DATA_PATH=/opt/victor/VICTOR/data/GRCh38
+slurm.annotate: CHF=/opt/victor/VICTOR/data/GRCh38/seq/GRCh38.chr_noMnoY
+slurm.annotate: NUM_CHR=23
+slurm.annotate: NCPU=4
+slurm.annotate: MEM_TOTAL=3
+slurm.annotate: QC_THREADS=1
+slurm.annotate: PRL_OPT=-j 4
+shell is slurm.annotate
+slurm.annotate: begin to split a VCF by chromosome and split multi-allelic variants Tue Nov 18 12:50:17 UTC 2025
+grep: /opt/victor/wdir/slurm.annotate.run_1.stderr: No such file or directory
+grep: /opt/victor/wdir/slurm.annotate.run_1.stderr: No such file or directory
+slurm.annotate: STEP_0 completed Tue Nov 18 12:50:18 UTC 2025
+slurm.annotate: begin to do variant-wise quality control and basic annotations Tue Nov 18 12:50:18 UTC 2025
+314: Read parameters from /opt/victor/VICTOR/etc/par.txt
+314: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.1.ann.log
+311: Read parameters from /opt/victor/VICTOR/etc/par.txt
+311: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+324: Read parameters from /opt/victor/VICTOR/etc/par.txt
+324: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.1.sample_qc --out-vqs=output.1.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+324: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+311: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+314: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+314: Read variants of known significance (VKS) from ClinVar1reports
+307: Read parameters from /opt/victor/VICTOR/etc/par.txt
+307: Program started: vSPLIT output.1.vcf.gz
+307: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+318: Read parameters from /opt/victor/VICTOR/etc/par.txt
+318: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+322: Read parameters from /opt/victor/VICTOR/etc/par.txt
+322: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+316: Read parameters from /opt/victor/VICTOR/etc/par.txt
+316: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+320: Read parameters from /opt/victor/VICTOR/etc/par.txt
+320: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+323: Read parameters from /opt/victor/VICTOR/etc/par.txt
+323: Program started: vDEL --no-sort --check-ms=output.1 --info-func=vAnnGeneAll
+323: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+318: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+314: Read variants of known risk (VKR) from knownRiskAllele
+314: Read gene data from refGeneLite
+314: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+314: Read pre-annotated variants from @GDB_scSNV
+314: Read pre-annotated sites from @GDB_TScan
+314: Read pre-annotated regions from ensembl_mf.bed
+314: Read Enhancer-TargetGene Pairs from @GDB_RED
+314: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+314: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+314: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+314: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+314: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:12 UTC 2025 Finished QC for output.1.vcf.gz (0:00:54)
+306: Read parameters from /opt/victor/VICTOR/etc/par.txt
+306: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.2.ann.log
+319: Read parameters from /opt/victor/VICTOR/etc/par.txt
+319: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.2.sample_qc --out-vqs=output.2.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+319: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+305: Read parameters from /opt/victor/VICTOR/etc/par.txt
+305: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+305: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+306: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+306: Read variants of known significance (VKS) from ClinVar1reports
+303: Read parameters from /opt/victor/VICTOR/etc/par.txt
+303: Program started: vSPLIT output.2.vcf.gz
+303: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+310: Read parameters from /opt/victor/VICTOR/etc/par.txt
+310: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+315: Read parameters from /opt/victor/VICTOR/etc/par.txt
+315: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+312: Read parameters from /opt/victor/VICTOR/etc/par.txt
+312: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+308: Read parameters from /opt/victor/VICTOR/etc/par.txt
+308: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+317: Read parameters from /opt/victor/VICTOR/etc/par.txt
+317: Program started: vDEL --no-sort --check-ms=output.2 --info-func=vAnnGeneAll
+310: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+317: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+306: Read variants of known risk (VKR) from knownRiskAllele
+306: Read gene data from refGeneLite
+306: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+306: Read pre-annotated variants from @GDB_scSNV
+306: Read pre-annotated sites from @GDB_TScan
+306: Read pre-annotated regions from ensembl_mf.bed
+306: Read Enhancer-TargetGene Pairs from @GDB_RED
+306: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+306: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+306: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+306: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+306: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:12 UTC 2025 Finished QC for output.2.vcf.gz (0:00:54)
+331: Read parameters from /opt/victor/VICTOR/etc/par.txt
+331: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+332: Read parameters from /opt/victor/VICTOR/etc/par.txt
+332: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.3.ann.log
+340: Read parameters from /opt/victor/VICTOR/etc/par.txt
+340: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.3.sample_qc --out-vqs=output.3.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+340: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+332: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+331: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+332: Read variants of known significance (VKS) from ClinVar1reports
+329: Read parameters from /opt/victor/VICTOR/etc/par.txt
+329: Program started: vSPLIT output.3.vcf.gz
+329: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+336: Read parameters from /opt/victor/VICTOR/etc/par.txt
+336: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+334: Read parameters from /opt/victor/VICTOR/etc/par.txt
+338: Read parameters from /opt/victor/VICTOR/etc/par.txt
+334: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+338: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+337: Read parameters from /opt/victor/VICTOR/etc/par.txt
+337: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+339: Read parameters from /opt/victor/VICTOR/etc/par.txt
+339: Program started: vDEL --no-sort --check-ms=output.3 --info-func=vAnnGeneAll
+336: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+339: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+332: Read variants of known risk (VKR) from knownRiskAllele
+332: Read gene data from refGeneLite
+332: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+332: Read pre-annotated variants from @GDB_scSNV
+332: Read pre-annotated sites from @GDB_TScan
+332: Read pre-annotated regions from ensembl_mf.bed
+332: Read Enhancer-TargetGene Pairs from @GDB_RED
+332: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+332: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+332: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+332: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+332: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:12 UTC 2025 Finished QC for output.3.vcf.gz (0:00:54)
+345: Read parameters from /opt/victor/VICTOR/etc/par.txt
+345: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.4.ann.log
+344: Read parameters from /opt/victor/VICTOR/etc/par.txt
+344: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+351: Read parameters from /opt/victor/VICTOR/etc/par.txt
+351: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.4.sample_qc --out-vqs=output.4.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+351: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+344: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+345: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+345: Read variants of known significance (VKS) from ClinVar1reports
+342: Read parameters from /opt/victor/VICTOR/etc/par.txt
+342: Program started: vSPLIT output.4.vcf.gz
+342: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+347: Read parameters from /opt/victor/VICTOR/etc/par.txt
+347: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+349: Read parameters from /opt/victor/VICTOR/etc/par.txt
+349: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+348: Read parameters from /opt/victor/VICTOR/etc/par.txt
+346: Read parameters from /opt/victor/VICTOR/etc/par.txt
+348: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+346: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+350: Read parameters from /opt/victor/VICTOR/etc/par.txt
+350: Program started: vDEL --no-sort --check-ms=output.4 --info-func=vAnnGeneAll
+347: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+350: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+345: Read variants of known risk (VKR) from knownRiskAllele
+345: Read gene data from refGeneLite
+345: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+345: Read pre-annotated variants from @GDB_scSNV
+345: Read pre-annotated sites from @GDB_TScan
+345: Read pre-annotated regions from ensembl_mf.bed
+345: Read Enhancer-TargetGene Pairs from @GDB_RED
+345: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+345: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+345: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+345: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+345: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:12 UTC 2025 Finished QC for output.4.vcf.gz (0:00:54)
+470: Read parameters from /opt/victor/VICTOR/etc/par.txt
+466: Read parameters from /opt/victor/VICTOR/etc/par.txt
+470: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.5.sample_qc --out-vqs=output.5.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+466: Program started: vDEL --no-sort --check-ms=output.5 --info-func=vAnnGeneAll
+454: Read parameters from /opt/victor/VICTOR/etc/par.txt
+454: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+450: Read parameters from /opt/victor/VICTOR/etc/par.txt
+450: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+462: Read parameters from /opt/victor/VICTOR/etc/par.txt
+458: Read parameters from /opt/victor/VICTOR/etc/par.txt
+462: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+458: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+447: Read parameters from /opt/victor/VICTOR/etc/par.txt
+447: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.5.ann.log
+444: Read parameters from /opt/victor/VICTOR/etc/par.txt
+444: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+470: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+466: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+454: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+447: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+444: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+436: Read parameters from /opt/victor/VICTOR/etc/par.txt
+436: Program started: vSPLIT output.5.vcf.gz
+436: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+447: Read variants of known significance (VKS) from ClinVar1reports
+447: Read variants of known risk (VKR) from knownRiskAllele
+447: Read gene data from refGeneLite
+447: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+447: Read pre-annotated variants from @GDB_scSNV
+447: Read pre-annotated sites from @GDB_TScan
+447: Read pre-annotated regions from ensembl_mf.bed
+447: Read Enhancer-TargetGene Pairs from @GDB_RED
+447: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+447: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+447: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+447: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+447: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:53 UTC 2025 Finished QC for output.5.vcf.gz (0:00:39)
+464: Read parameters from /opt/victor/VICTOR/etc/par.txt
+459: Read parameters from /opt/victor/VICTOR/etc/par.txt
+464: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.6.sample_qc --out-vqs=output.6.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+459: Program started: vDEL --no-sort --check-ms=output.6 --info-func=vAnnGeneAll
+449: Read parameters from /opt/victor/VICTOR/etc/par.txt
+449: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+456: Read parameters from /opt/victor/VICTOR/etc/par.txt
+445: Read parameters from /opt/victor/VICTOR/etc/par.txt
+456: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+445: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+452: Read parameters from /opt/victor/VICTOR/etc/par.txt
+452: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+437: Read parameters from /opt/victor/VICTOR/etc/par.txt
+437: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+441: Read parameters from /opt/victor/VICTOR/etc/par.txt
+441: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.6.ann.log
+459: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+464: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+449: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+441: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+437: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+431: Read parameters from /opt/victor/VICTOR/etc/par.txt
+431: Program started: vSPLIT output.6.vcf.gz
+431: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+441: Read variants of known significance (VKS) from ClinVar1reports
+441: Read variants of known risk (VKR) from knownRiskAllele
+441: Read gene data from refGeneLite
+441: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+441: Read pre-annotated variants from @GDB_scSNV
+441: Read pre-annotated sites from @GDB_TScan
+441: Read pre-annotated regions from ensembl_mf.bed
+441: Read Enhancer-TargetGene Pairs from @GDB_RED
+441: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+441: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+441: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+441: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+441: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:53 UTC 2025 Finished QC for output.6.vcf.gz (0:00:39)
+469: Read parameters from /opt/victor/VICTOR/etc/par.txt
+463: Read parameters from /opt/victor/VICTOR/etc/par.txt
+463: Program started: vDEL --no-sort --check-ms=output.7 --info-func=vAnnGeneAll
+469: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.7.sample_qc --out-vqs=output.7.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+451: Read parameters from /opt/victor/VICTOR/etc/par.txt
+451: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+446: Read parameters from /opt/victor/VICTOR/etc/par.txt
+446: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+455: Read parameters from /opt/victor/VICTOR/etc/par.txt
+455: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+460: Read parameters from /opt/victor/VICTOR/etc/par.txt
+460: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+442: Read parameters from /opt/victor/VICTOR/etc/par.txt
+442: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.7.ann.log
+438: Read parameters from /opt/victor/VICTOR/etc/par.txt
+438: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+469: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+451: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+463: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+442: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+438: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+430: Read parameters from /opt/victor/VICTOR/etc/par.txt
+430: Program started: vSPLIT output.7.vcf.gz
+430: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+442: Read variants of known significance (VKS) from ClinVar1reports
+442: Read variants of known risk (VKR) from knownRiskAllele
+442: Read gene data from refGeneLite
+442: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+442: Read pre-annotated variants from @GDB_scSNV
+442: Read pre-annotated sites from @GDB_TScan
+442: Read pre-annotated regions from ensembl_mf.bed
+442: Read Enhancer-TargetGene Pairs from @GDB_RED
+442: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+442: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+442: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+442: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+442: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:53 UTC 2025 Finished QC for output.7.vcf.gz (0:00:39)
+465: Read parameters from /opt/victor/VICTOR/etc/par.txt
+461: Read parameters from /opt/victor/VICTOR/etc/par.txt
+461: Program started: vDEL --no-sort --check-ms=output.8 --info-func=vAnnGeneAll
+465: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.8.sample_qc --out-vqs=output.8.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+448: Read parameters from /opt/victor/VICTOR/etc/par.txt
+448: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+453: Read parameters from /opt/victor/VICTOR/etc/par.txt
+453: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+443: Read parameters from /opt/victor/VICTOR/etc/par.txt
+443: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+457: Read parameters from /opt/victor/VICTOR/etc/par.txt
+457: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+439: Read parameters from /opt/victor/VICTOR/etc/par.txt
+439: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.8.ann.log
+435: Read parameters from /opt/victor/VICTOR/etc/par.txt
+435: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+461: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+465: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+448: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+435: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+439: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+429: Read parameters from /opt/victor/VICTOR/etc/par.txt
+429: Program started: vSPLIT output.8.vcf.gz
+429: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+439: Read variants of known significance (VKS) from ClinVar1reports
+439: Read variants of known risk (VKR) from knownRiskAllele
+439: Read gene data from refGeneLite
+439: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+439: Read pre-annotated variants from @GDB_scSNV
+439: Read pre-annotated sites from @GDB_TScan
+439: Read pre-annotated regions from ensembl_mf.bed
+439: Read Enhancer-TargetGene Pairs from @GDB_RED
+439: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+439: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+439: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+439: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+439: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:51:53 UTC 2025 Finished QC for output.8.vcf.gz (0:00:39)
+571: Read parameters from /opt/victor/VICTOR/etc/par.txt
+583: Read parameters from /opt/victor/VICTOR/etc/par.txt
+571: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+583: Program started: vDEL --no-sort --check-ms=output.9 --info-func=vAnnGeneAll
+587: Read parameters from /opt/victor/VICTOR/etc/par.txt
+587: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.9.sample_qc --out-vqs=output.9.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+579: Read parameters from /opt/victor/VICTOR/etc/par.txt
+575: Read parameters from /opt/victor/VICTOR/etc/par.txt
+579: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+575: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+568: Read parameters from /opt/victor/VICTOR/etc/par.txt
+568: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+587: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+571: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+583: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+552: Read parameters from /opt/victor/VICTOR/etc/par.txt
+552: Program started: vSPLIT output.9.vcf.gz
+552: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+564: Read parameters from /opt/victor/VICTOR/etc/par.txt
+560: Read parameters from /opt/victor/VICTOR/etc/par.txt
+564: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.9.ann.log
+560: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+560: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+564: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+564: Read variants of known significance (VKS) from ClinVar1reports
+564: Read variants of known risk (VKR) from knownRiskAllele
+564: Read gene data from refGeneLite
+564: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+564: Read pre-annotated variants from @GDB_scSNV
+564: Read pre-annotated sites from @GDB_TScan
+564: Read pre-annotated regions from ensembl_mf.bed
+564: Read Enhancer-TargetGene Pairs from @GDB_RED
+564: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+564: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+564: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+564: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+564: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:52:33 UTC 2025 Finished QC for output.9.vcf.gz (0:00:38)
+570: Read parameters from /opt/victor/VICTOR/etc/par.txt
+581: Read parameters from /opt/victor/VICTOR/etc/par.txt
+570: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+581: Program started: vDEL --no-sort --check-ms=output.10 --info-func=vAnnGeneAll
+586: Read parameters from /opt/victor/VICTOR/etc/par.txt
+586: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.10.sample_qc --out-vqs=output.10.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+573: Read parameters from /opt/victor/VICTOR/etc/par.txt
+566: Read parameters from /opt/victor/VICTOR/etc/par.txt
+573: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+577: Read parameters from /opt/victor/VICTOR/etc/par.txt
+577: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+566: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+586: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+570: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+581: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+551: Read parameters from /opt/victor/VICTOR/etc/par.txt
+551: Program started: vSPLIT output.10.vcf.gz
+551: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+558: Read parameters from /opt/victor/VICTOR/etc/par.txt
+558: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+562: Read parameters from /opt/victor/VICTOR/etc/par.txt
+562: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.10.ann.log
+558: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+562: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+562: Read variants of known significance (VKS) from ClinVar1reports
+562: Read variants of known risk (VKR) from knownRiskAllele
+562: Read gene data from refGeneLite
+562: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+562: Read pre-annotated variants from @GDB_scSNV
+562: Read pre-annotated sites from @GDB_TScan
+562: Read pre-annotated regions from ensembl_mf.bed
+562: Read Enhancer-TargetGene Pairs from @GDB_RED
+562: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+562: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+562: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+562: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+562: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:52:33 UTC 2025 Finished QC for output.10.vcf.gz (0:00:38)
+578: Read parameters from /opt/victor/VICTOR/etc/par.txt
+565: Read parameters from /opt/victor/VICTOR/etc/par.txt
+565: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+578: Program started: vDEL --no-sort --check-ms=output.11 --info-func=vAnnGeneAll
+582: Read parameters from /opt/victor/VICTOR/etc/par.txt
+582: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.11.sample_qc --out-vqs=output.11.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+569: Read parameters from /opt/victor/VICTOR/etc/par.txt
+569: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+561: Read parameters from /opt/victor/VICTOR/etc/par.txt
+574: Read parameters from /opt/victor/VICTOR/etc/par.txt
+561: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+574: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+582: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+578: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+565: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+549: Read parameters from /opt/victor/VICTOR/etc/par.txt
+549: Program started: vSPLIT output.11.vcf.gz
+549: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+553: Read parameters from /opt/victor/VICTOR/etc/par.txt
+553: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+557: Read parameters from /opt/victor/VICTOR/etc/par.txt
+557: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.11.ann.log
+557: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+553: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+557: Read variants of known significance (VKS) from ClinVar1reports
+557: Read variants of known risk (VKR) from knownRiskAllele
+557: Read gene data from refGeneLite
+557: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+557: Read pre-annotated variants from @GDB_scSNV
+557: Read pre-annotated sites from @GDB_TScan
+557: Read pre-annotated regions from ensembl_mf.bed
+557: Read Enhancer-TargetGene Pairs from @GDB_RED
+557: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+557: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+557: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+557: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+557: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:52:33 UTC 2025 Finished QC for output.11.vcf.gz (0:00:38)
+589: Read parameters from /opt/victor/VICTOR/etc/par.txt
+576: Read parameters from /opt/victor/VICTOR/etc/par.txt
+589: Program started: vDEL --no-sort --check-ms=output.12 --info-func=vAnnGeneAll
+576: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+591: Read parameters from /opt/victor/VICTOR/etc/par.txt
+591: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.12.sample_qc --out-vqs=output.12.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+584: Read parameters from /opt/victor/VICTOR/etc/par.txt
+572: Read parameters from /opt/victor/VICTOR/etc/par.txt
+580: Read parameters from /opt/victor/VICTOR/etc/par.txt
+580: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+572: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+584: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+591: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+589: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+576: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+555: Read parameters from /opt/victor/VICTOR/etc/par.txt
+555: Program started: vSPLIT output.12.vcf.gz
+555: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+563: Read parameters from /opt/victor/VICTOR/etc/par.txt
+563: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+567: Read parameters from /opt/victor/VICTOR/etc/par.txt
+567: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.12.ann.log
+563: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+567: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+567: Read variants of known significance (VKS) from ClinVar1reports
+567: Read variants of known risk (VKR) from knownRiskAllele
+567: Read gene data from refGeneLite
+567: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+567: Read pre-annotated variants from @GDB_scSNV
+567: Read pre-annotated sites from @GDB_TScan
+567: Read pre-annotated regions from ensembl_mf.bed
+567: Read Enhancer-TargetGene Pairs from @GDB_RED
+567: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+567: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+567: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+567: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+567: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:52:33 UTC 2025 Finished QC for output.12.vcf.gz (0:00:38)
+705: Read parameters from /opt/victor/VICTOR/etc/par.txt
+701: Read parameters from /opt/victor/VICTOR/etc/par.txt
+705: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.14.sample_qc --out-vqs=output.14.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+701: Program started: vDEL --no-sort --check-ms=output.14 --info-func=vAnnGeneAll
+689: Read parameters from /opt/victor/VICTOR/etc/par.txt
+689: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+701: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+705: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+681: Read parameters from /opt/victor/VICTOR/etc/par.txt
+681: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.14.ann.log
+678: Read parameters from /opt/victor/VICTOR/etc/par.txt
+678: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+689: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+697: Read parameters from /opt/victor/VICTOR/etc/par.txt
+697: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+693: Read parameters from /opt/victor/VICTOR/etc/par.txt
+693: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+685: Read parameters from /opt/victor/VICTOR/etc/par.txt
+685: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+681: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+678: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+681: Read variants of known significance (VKS) from ClinVar1reports
+670: Read parameters from /opt/victor/VICTOR/etc/par.txt
+670: Program started: vSPLIT output.14.vcf.gz
+670: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+681: Read variants of known risk (VKR) from knownRiskAllele
+681: Read gene data from refGeneLite
+681: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+681: Read pre-annotated variants from @GDB_scSNV
+681: Read pre-annotated sites from @GDB_TScan
+681: Read pre-annotated regions from ensembl_mf.bed
+681: Read Enhancer-TargetGene Pairs from @GDB_RED
+681: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+681: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+681: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+681: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+681: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:53:16 UTC 2025 Finished QC for output.14.vcf.gz (0:00:41)
+711: Read parameters from /opt/victor/VICTOR/etc/par.txt
+708: Read parameters from /opt/victor/VICTOR/etc/par.txt
+711: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.15.sample_qc --out-vqs=output.15.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+708: Program started: vDEL --no-sort --check-ms=output.15 --info-func=vAnnGeneAll
+695: Read parameters from /opt/victor/VICTOR/etc/par.txt
+695: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+711: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+708: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+686: Read parameters from /opt/victor/VICTOR/etc/par.txt
+686: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.15.ann.log
+682: Read parameters from /opt/victor/VICTOR/etc/par.txt
+682: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+695: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+699: Read parameters from /opt/victor/VICTOR/etc/par.txt
+690: Read parameters from /opt/victor/VICTOR/etc/par.txt
+703: Read parameters from /opt/victor/VICTOR/etc/par.txt
+699: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+690: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+703: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+682: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+686: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+686: Read variants of known significance (VKS) from ClinVar1reports
+673: Read parameters from /opt/victor/VICTOR/etc/par.txt
+673: Program started: vSPLIT output.15.vcf.gz
+673: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+686: Read variants of known risk (VKR) from knownRiskAllele
+686: Read gene data from refGeneLite
+686: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+686: Read pre-annotated variants from @GDB_scSNV
+686: Read pre-annotated sites from @GDB_TScan
+686: Read pre-annotated regions from ensembl_mf.bed
+686: Read Enhancer-TargetGene Pairs from @GDB_RED
+686: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+686: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+686: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+686: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+686: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:53:18 UTC 2025 Finished QC for output.15.vcf.gz (0:00:43)
+704: Read parameters from /opt/victor/VICTOR/etc/par.txt
+700: Read parameters from /opt/victor/VICTOR/etc/par.txt
+704: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.16.sample_qc --out-vqs=output.16.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+700: Program started: vDEL --no-sort --check-ms=output.16 --info-func=vAnnGeneAll
+688: Read parameters from /opt/victor/VICTOR/etc/par.txt
+688: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+704: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+700: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+680: Read parameters from /opt/victor/VICTOR/etc/par.txt
+676: Read parameters from /opt/victor/VICTOR/etc/par.txt
+680: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.16.ann.log
+676: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+688: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+684: Read parameters from /opt/victor/VICTOR/etc/par.txt
+692: Read parameters from /opt/victor/VICTOR/etc/par.txt
+684: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+692: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+696: Read parameters from /opt/victor/VICTOR/etc/par.txt
+696: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+676: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+680: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+680: Read variants of known significance (VKS) from ClinVar1reports
+669: Read parameters from /opt/victor/VICTOR/etc/par.txt
+669: Program started: vSPLIT output.16.vcf.gz
+669: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+680: Read variants of known risk (VKR) from knownRiskAllele
+680: Read gene data from refGeneLite
+680: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+680: Read pre-annotated variants from @GDB_scSNV
+680: Read pre-annotated sites from @GDB_TScan
+680: Read pre-annotated regions from ensembl_mf.bed
+680: Read Enhancer-TargetGene Pairs from @GDB_RED
+680: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+680: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+680: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+680: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+680: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:53:16 UTC 2025 Finished QC for output.16.vcf.gz (0:00:41)
+795: Read parameters from /opt/victor/VICTOR/etc/par.txt
+798: Read parameters from /opt/victor/VICTOR/etc/par.txt
+785: Read parameters from /opt/victor/VICTOR/etc/par.txt
+795: Program started: vDEL --no-sort --check-ms=output.18 --info-func=vAnnGeneAll
+798: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.18.sample_qc --out-vqs=output.18.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+785: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+785: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+798: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+795: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+776: Read parameters from /opt/victor/VICTOR/etc/par.txt
+779: Read parameters from /opt/victor/VICTOR/etc/par.txt
+779: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.18.ann.log
+776: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+789: Read parameters from /opt/victor/VICTOR/etc/par.txt
+783: Read parameters from /opt/victor/VICTOR/etc/par.txt
+789: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+783: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+792: Read parameters from /opt/victor/VICTOR/etc/par.txt
+792: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+776: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+779: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+771: Read parameters from /opt/victor/VICTOR/etc/par.txt
+771: Program started: vSPLIT output.18.vcf.gz
+771: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+779: Read variants of known significance (VKS) from ClinVar1reports
+779: Read variants of known risk (VKR) from knownRiskAllele
+779: Read gene data from refGeneLite
+779: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+779: Read pre-annotated variants from @GDB_scSNV
+779: Read pre-annotated sites from @GDB_TScan
+779: Read pre-annotated regions from ensembl_mf.bed
+779: Read Enhancer-TargetGene Pairs from @GDB_RED
+779: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+779: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+779: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+779: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+779: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:53:45 UTC 2025 Finished QC for output.18.vcf.gz (0:00:27)
+797: Read parameters from /opt/victor/VICTOR/etc/par.txt
+800: Read parameters from /opt/victor/VICTOR/etc/par.txt
+787: Read parameters from /opt/victor/VICTOR/etc/par.txt
+800: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.19.sample_qc --out-vqs=output.19.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+797: Program started: vDEL --no-sort --check-ms=output.19 --info-func=vAnnGeneAll
+787: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+800: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+797: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+787: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+781: Read parameters from /opt/victor/VICTOR/etc/par.txt
+781: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.19.ann.log
+778: Read parameters from /opt/victor/VICTOR/etc/par.txt
+778: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+784: Read parameters from /opt/victor/VICTOR/etc/par.txt
+784: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+793: Read parameters from /opt/victor/VICTOR/etc/par.txt
+790: Read parameters from /opt/victor/VICTOR/etc/par.txt
+793: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+790: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+778: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+781: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+772: Read parameters from /opt/victor/VICTOR/etc/par.txt
+772: Program started: vSPLIT output.19.vcf.gz
+772: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+781: Read variants of known significance (VKS) from ClinVar1reports
+781: Read variants of known risk (VKR) from knownRiskAllele
+781: Read gene data from refGeneLite
+781: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+781: Read pre-annotated variants from @GDB_scSNV
+781: Read pre-annotated sites from @GDB_TScan
+781: Read pre-annotated regions from ensembl_mf.bed
+781: Read Enhancer-TargetGene Pairs from @GDB_RED
+781: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+781: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+781: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+781: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+781: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:53:45 UTC 2025 Finished QC for output.19.vcf.gz (0:00:27)
+861: Read parameters from /opt/victor/VICTOR/etc/par.txt
+859: Read parameters from /opt/victor/VICTOR/etc/par.txt
+861: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.20.sample_qc --out-vqs=output.20.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+859: Program started: vDEL --no-sort --check-ms=output.20 --info-func=vAnnGeneAll
+853: Read parameters from /opt/victor/VICTOR/etc/par.txt
+853: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+861: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+847: Read parameters from /opt/victor/VICTOR/etc/par.txt
+847: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+849: Read parameters from /opt/victor/VICTOR/etc/par.txt
+849: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.20.ann.log
+859: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+843: Read parameters from /opt/victor/VICTOR/etc/par.txt
+843: Program started: vSPLIT output.20.vcf.gz
+843: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+853: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+847: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+849: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+857: Read parameters from /opt/victor/VICTOR/etc/par.txt
+857: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+855: Read parameters from /opt/victor/VICTOR/etc/par.txt
+851: Read parameters from /opt/victor/VICTOR/etc/par.txt
+855: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+851: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+849: Read variants of known significance (VKS) from ClinVar1reports
+849: Read variants of known risk (VKR) from knownRiskAllele
+849: Read gene data from refGeneLite
+849: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+849: Read pre-annotated variants from @GDB_scSNV
+849: Read pre-annotated sites from @GDB_TScan
+849: Read pre-annotated regions from ensembl_mf.bed
+849: Read Enhancer-TargetGene Pairs from @GDB_RED
+849: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+849: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+849: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+849: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+849: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:54:12 UTC 2025 Finished QC for output.20.vcf.gz (0:00:27)
+856: Read parameters from /opt/victor/VICTOR/etc/par.txt
+858: Read parameters from /opt/victor/VICTOR/etc/par.txt
+858: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.21.sample_qc --out-vqs=output.21.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+856: Program started: vDEL --no-sort --check-ms=output.21 --info-func=vAnnGeneAll
+850: Read parameters from /opt/victor/VICTOR/etc/par.txt
+850: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+858: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+846: Read parameters from /opt/victor/VICTOR/etc/par.txt
+846: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.21.ann.log
+844: Read parameters from /opt/victor/VICTOR/etc/par.txt
+844: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+856: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+841: Read parameters from /opt/victor/VICTOR/etc/par.txt
+841: Program started: vSPLIT output.21.vcf.gz
+841: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+846: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+850: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+844: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+852: Read parameters from /opt/victor/VICTOR/etc/par.txt
+854: Read parameters from /opt/victor/VICTOR/etc/par.txt
+852: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+854: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+848: Read parameters from /opt/victor/VICTOR/etc/par.txt
+848: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+846: Read variants of known significance (VKS) from ClinVar1reports
+846: Read variants of known risk (VKR) from knownRiskAllele
+846: Read gene data from refGeneLite
+846: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+846: Read pre-annotated variants from @GDB_scSNV
+846: Read pre-annotated sites from @GDB_TScan
+846: Read pre-annotated regions from ensembl_mf.bed
+846: Read Enhancer-TargetGene Pairs from @GDB_RED
+846: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+846: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+846: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+846: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+846: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:54:12 UTC 2025 Finished QC for output.21.vcf.gz (0:00:27)
+920: Read parameters from /opt/victor/VICTOR/etc/par.txt
+920: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.X.sample_qc --out-vqs=output.X.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+917: Read parameters from /opt/victor/VICTOR/etc/par.txt
+917: Program started: vDEL --no-sort --check-ms=output.X --info-func=vAnnGeneAll
+920: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+917: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+911: Read parameters from /opt/victor/VICTOR/etc/par.txt
+911: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+915: Read parameters from /opt/victor/VICTOR/etc/par.txt
+913: Read parameters from /opt/victor/VICTOR/etc/par.txt
+909: Read parameters from /opt/victor/VICTOR/etc/par.txt
+913: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+909: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+915: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+906: Read parameters from /opt/victor/VICTOR/etc/par.txt
+906: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+908: Read parameters from /opt/victor/VICTOR/etc/par.txt
+908: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.X.ann.log
+911: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+906: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+908: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+902: Read parameters from /opt/victor/VICTOR/etc/par.txt
+902: Program started: vSPLIT output.X.vcf.gz
+902: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+908: Read variants of known significance (VKS) from ClinVar1reports
+908: Read variants of known risk (VKR) from knownRiskAllele
+908: Read gene data from refGeneLite
+908: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+908: Read pre-annotated variants from @GDB_scSNV
+908: Read pre-annotated sites from @GDB_TScan
+908: Read pre-annotated regions from ensembl_mf.bed
+908: Read Enhancer-TargetGene Pairs from @GDB_RED
+908: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+908: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+908: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+908: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+908: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:54:38 UTC 2025 Finished QC for output.X.vcf.gz (0:00:26)
+919: Read parameters from /opt/victor/VICTOR/etc/par.txt
+918: Read parameters from /opt/victor/VICTOR/etc/par.txt
+918: Program started: vDEL --no-sort --check-ms=output.22 --info-func=vAnnGeneAll
+919: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.22.sample_qc --out-vqs=output.22.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+919: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+918: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+912: Read parameters from /opt/victor/VICTOR/etc/par.txt
+912: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+914: Read parameters from /opt/victor/VICTOR/etc/par.txt
+914: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+916: Read parameters from /opt/victor/VICTOR/etc/par.txt
+910: Read parameters from /opt/victor/VICTOR/etc/par.txt
+916: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+910: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+905: Read parameters from /opt/victor/VICTOR/etc/par.txt
+905: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+907: Read parameters from /opt/victor/VICTOR/etc/par.txt
+907: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.22.ann.log
+912: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+905: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+907: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+901: Read parameters from /opt/victor/VICTOR/etc/par.txt
+901: Program started: vSPLIT output.22.vcf.gz
+901: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+907: Read variants of known significance (VKS) from ClinVar1reports
+907: Read variants of known risk (VKR) from knownRiskAllele
+907: Read gene data from refGeneLite
+907: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+907: Read pre-annotated variants from @GDB_scSNV
+907: Read pre-annotated sites from @GDB_TScan
+907: Read pre-annotated regions from ensembl_mf.bed
+907: Read Enhancer-TargetGene Pairs from @GDB_RED
+907: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+907: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+907: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+907: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+907: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+victor_by_chr: Tue Nov 18 12:54:38 UTC 2025 Finished QC for output.22.vcf.gz (0:00:26)
+706: Read parameters from /opt/victor/VICTOR/etc/par.txt
+702: Read parameters from /opt/victor/VICTOR/etc/par.txt
+706: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.13.sample_qc --out-vqs=output.13.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+702: Program started: vDEL --no-sort --check-ms=output.13 --info-func=vAnnGeneAll
+691: Read parameters from /opt/victor/VICTOR/etc/par.txt
+691: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+706: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+702: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+679: Read parameters from /opt/victor/VICTOR/etc/par.txt
+679: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+683: Read parameters from /opt/victor/VICTOR/etc/par.txt
+683: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.13.ann.log
+691: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+694: Read parameters from /opt/victor/VICTOR/etc/par.txt
+687: Read parameters from /opt/victor/VICTOR/etc/par.txt
+694: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+687: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+698: Read parameters from /opt/victor/VICTOR/etc/par.txt
+698: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+683: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+679: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+683: Read variants of known significance (VKS) from ClinVar1reports
+671: Read parameters from /opt/victor/VICTOR/etc/par.txt
+671: Program started: vSPLIT output.13.vcf.gz
+671: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+683: Read variants of known risk (VKR) from knownRiskAllele
+683: Read gene data from refGeneLite
+683: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+683: Read pre-annotated variants from @GDB_scSNV
+683: Read pre-annotated sites from @GDB_TScan
+683: Read pre-annotated regions from ensembl_mf.bed
+683: Read Enhancer-TargetGene Pairs from @GDB_RED
+683: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+683: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+683: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+683: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+683: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+702:         71 variants calculated by PROVEAN
+702:       5534 variants calculated by the highest score among all possible missense variants
+victor_by_chr: Tue Nov 18 12:58:15 UTC 2025 Finished QC for output.13.vcf.gz (0:05:40)
+786: Read parameters from /opt/victor/VICTOR/etc/par.txt
+796: Read parameters from /opt/victor/VICTOR/etc/par.txt
+794: Read parameters from /opt/victor/VICTOR/etc/par.txt
+796: Program started: vQC --spl= --info-func vAnnGeneAll --rm-ii-MaxAF-lt=0.2 --bdel-cutoff=-0.0592577 --nt=auto-10 --sample-qc=output.17.sample_qc --out-vqs=output.17.vqslod --nt=1 --filt-miss-rate=0.01 --do-nothing
+786: Program started: vAnnBase --add-info --ann=BayesDel_nsfp33a_noAF -x=3 --min=-1.5 --step=0.01 --indel=max --padding=1
+794: Program started: vDEL --no-sort --check-ms=output.17 --info-func=vAnnGeneAll
+796: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+786: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+794: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+780: Read parameters from /opt/victor/VICTOR/etc/par.txt
+777: Read parameters from /opt/victor/VICTOR/etc/par.txt
+780: Program started: vAnnGene --rm-nonfunc=no --no-split --sort-bp --add-info --info-func=vAnnGeneAll --log=output.17.ann.log
+777: Program started: vAnnGene --rm-nonfunc=no --norm-only --no-big-indel 50
+782: Read parameters from /opt/victor/VICTOR/etc/par.txt
+788: Read parameters from /opt/victor/VICTOR/etc/par.txt
+782: Program started: vAnnDel -q --add-info --ann=MaxAF_201911ct.gz --add-ms
+788: Program started: vAnnDel -q --add-info --ann=InDels.provean.tsv.gz -f 5 --wr=PROVEAN --preload --indel-only
+791: Read parameters from /opt/victor/VICTOR/etc/par.txt
+791: Program started: vAnnDel -q --add-info --ann= -f 5 --wr=PROVEAN --preload --indel-only
+780: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+777: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+770: Read parameters from /opt/victor/VICTOR/etc/par.txt
+770: Program started: vSPLIT output.17.vcf.gz
+770: Set data folder to /opt/victor/VICTOR/data/GRCh38/
+780: Read variants of known significance (VKS) from ClinVar1reports
+780: Read variants of known risk (VKR) from knownRiskAllele
+780: Read gene data from refGeneLite
+780: Read ancestral variants from /opt/victor/VICTOR/data/GRCh38/refGene.anc
+780: Read pre-annotated variants from @GDB_scSNV
+780: Read pre-annotated sites from @GDB_TScan
+780: Read pre-annotated regions from ensembl_mf.bed
+780: Read Enhancer-TargetGene Pairs from @GDB_RED
+780: Read Enhancer-TargetGene Pairs from @GDB_JEME_EL
+780: Read Enhancer-TargetGene Pairs from @GDB_JEME_FL
+780: Read Enhancer-TargetGene Pairs from @GDB_FOCS_E
+780: Read Enhancer-TargetGene Pairs from @GDB_FOCS_P
+780: Read Enhancer-TargetGene Pairs from @GDB_PETModule_human
+794:         43 variants calculated by PROVEAN
+794:       3800 variants calculated by the highest score among all possible missense variants
+victor_by_chr: Tue Nov 18 12:58:26 UTC 2025 Finished QC for output.17.vcf.gz (0:05:08)
+cat: 'output.*.vqslod': No such file or directory
+grep: /opt/victor/wdir/slurm.annotate.run_1.stderr: No such file or directory
+slurm.annotate: STEP_1 completed Tue Nov 18 12:58:28 UTC 2025
+slurm.annotate: begin to annotate functional consequence, fill in missing PROVEAN, and compute BayesDel scores Tue Nov 18 12:58:28 UTC 2025
+slurm.annotate: Please calculate PROVEAN for variants in $OUT.for_PROV at http://provean.jcvi.org/, save the condensed result file
+slurm.annotate: as xxx.result.one.tsv, set PVN=xxx.result.one.tsv in "Main Parameters", and then do STEP_2 and beyond.
+grep: /opt/victor/wdir/slurm.annotate.run_1.stderr: No such file or directory
+grep: /opt/victor/wdir/slurm.annotate.run_1.stderr: No such file or directory
