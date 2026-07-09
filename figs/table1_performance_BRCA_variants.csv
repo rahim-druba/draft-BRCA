@@ -1,0 +1,16 @@
+Model,Validation setting,Operating point,Accuracy,Precision,Sensitivity,Specificity,F1,ROC-AUC,n
+RandomForest,Internal (stratified 20% hold-out),standard,0.9386,0.9474,0.9091,0.9612,0.9278,0.9635,-
+SVM,Internal (stratified 20% hold-out),standard,0.9167,0.9651,0.8384,0.9767,0.8973,0.9563,-
+GradientBoosting,Internal (stratified 20% hold-out),standard,0.9342,0.9468,0.899,0.9612,0.9223,0.9614,-
+XGBoost,Internal (stratified 20% hold-out),standard,0.9386,0.957,0.899,0.969,0.9271,0.9558,-
+ML_VotingEnsemble,Internal (stratified 20% hold-out),standard,0.9556,0.9485,0.9485,0.9609,0.9485,0.9805,-
+StackingEnsemble,Internal (stratified 20% hold-out),standard,0.96,0.9583,0.9485,0.9688,0.9534,0.98,-
+Hybrid_XGB,Internal (stratified 20% hold-out),standard,0.9689,0.9688,0.9588,0.9766,0.9637,0.9869,-
+CNN,Internal (stratified 20% hold-out),baseline (threshold=0.50),0.72,0.7237,0.567,0.8359,0.6358,0.739,-
+BiLSTM,Internal (stratified 20% hold-out),baseline (threshold=0.50),0.7244,0.6699,0.7113,0.7344,0.69,0.7729,-
+Hybrid_XGB,"External, all with >=1 score (798 variants)",-,0.995,0.9942,1.0,0.9633,0.9971,0.9971,798
+StackingEnsemble,"External, all with >=1 score (798 variants)",-,0.995,0.9957,0.9985,0.9725,0.9971,0.9965,798
+ML_VotingEnsemble,"External, all with >=1 score (798 variants)",-,0.995,0.9957,0.9985,0.9725,0.9971,0.9952,798
+Hybrid_XGB,"External, strict >=4 scores (169 variants)",-,0.9822,0.9538,1.0,0.972,0.9764,0.9989,169
+StackingEnsemble,"External, strict >=4 scores (169 variants)",-,0.9882,0.9688,1.0,0.9813,0.9841,0.9977,169
+ML_VotingEnsemble,"External, strict >=4 scores (169 variants)",-,0.9882,0.9688,1.0,0.9813,0.9841,0.9985,169

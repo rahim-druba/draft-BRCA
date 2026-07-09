@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+.venv-cu121/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS temp files
+~$*
+~WRL*.tmp
